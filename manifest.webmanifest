@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Agoal, el impostor de fútbol",
+  "short_name": "Agoal",
+  "description": "El impostor de fútbol para jugar con amigos desde un enlace.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07341f",
+  "theme_color": "#0c4227",
+  "lang": "es",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "img/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
