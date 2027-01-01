@@ -66,7 +66,7 @@ export function pickPool(all, { kind, level, leagues = [] }) {
   return { words, mixed };
 }
 
-/** Lee data/futbol.txt -> [{ kind, level, cat, icon, word, aliases, leagues, retired, decoy }] */
+/** Lee data/futbol.txt -> [{ kind, level, cat, icon, word, aliases, leagues, retired, id, decoy }] */
 export function parseFootball(text) {
   const out = [];
   let kind = null, level = '';
@@ -79,9 +79,9 @@ export function parseFootball(text) {
       continue;
     }
     if (!kind) continue;
-    const [names, leagues = '', retired = ''] = line.split('|').map((s) => s.trim());
+    const [names, leagues = '', ...marks] = line.split('|').map((s) => s.trim());
     const [word, rest = ''] = names.split('=').map((s) => s.trim());
-    if (word) out.push({ kind: kind.v, level, cat: kind.cat, icon: kind.icon, word, aliases: rest.split(',').map((s) => s.trim()).filter(Boolean), leagues: leagues.split(',').map((s) => s.trim()).filter(Boolean), retired: retired === 'retirado', decoy: null });
+    if (word) out.push({ kind: kind.v, level, cat: kind.cat, icon: kind.icon, word, aliases: rest.split(',').map((s) => s.trim()).filter(Boolean), leagues: leagues.split(',').map((s) => s.trim()).filter(Boolean), retired: marks.includes('retirado'), id: Number(marks.find((m) => m[0] === '#')?.slice(1)) || null, decoy: null });
   }
   return out;
 }
@@ -100,7 +100,9 @@ export function matchesFootball(guess, secret, all = []) {
 function namesOf({ kind, word, aliases }) {
   const names = [word, ...aliases];
   if (kind === KINDS.Jugadores.v) {
-    const parts = word.split(/\s+/);
+    const plain = word.replace(/\s*\(.*\)/, ''); // «Éderson (Atalanta)» se acierta con «Éderson»
+    names.push(plain);
+    const parts = plain.split(/\s+/);
     for (let i = 1; i < parts.length; i++) names.push(parts.slice(i).join(' '));
   }
   return names.map(normalize);

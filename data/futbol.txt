@@ -4,7 +4,10 @@
 # En los jugadores no hace falta poner el apellido suelto: ya vale solo.
 # Tras "|" va la liga: es, en, it, de, fr u otras. Un equipo, la de su país; un jugador, todas
 # aquellas por las que ha pasado (así no caduca con cada fichaje).
-# Al final, "| retirado" mete al jugador en Leyendas. Ante la duda, no se pone.
+# Después, "| retirado" mete al jugador en Leyendas. Ante la duda, no se pone.
+# Al final, "| #id" es el número del jugador en la lista original (players_filtered.json). Tiene
+# huecos a propósito: no renumerar.
+# Lo que va entre paréntesis se ve en la carta, pero no hace falta decirlo en la bala final.
 
 ## Equipos | fácil
 Real Madrid = Madrid | es
@@ -199,378 +202,1331 @@ Atlético Nacional = Nacional | otras
 Independiente del Valle | otras
 
 ## Jugadores | fácil
-Leo Messi = Lionel Messi | es, fr, otras
-Cristiano Ronaldo = Cristiano, CR7 | es, en, it, otras
-Neymar = Neymar Jr | es, fr, otras
-Kylian Mbappé | fr, es
-Erling Haaland | en, de, otras
-Lamine Yamal = Lamine | es
-Vinícius Júnior = Vinícius, Vini, Vini Jr, Vinícius Jr | es
-Jude Bellingham | de, es
-Pedri = Pedri González | es
-Gavi | es
-Rodri = Rodrigo Hernández, Rodri Hernández | es, en
-Nico Williams | es
-Raphinha | es, en, fr
-Robert Lewandowski | de, es
-Antoine Griezmann | es
-Luka Modrić | es, en, it
-Toni Kroos | de, es | retirado
-Karim Benzema | es, fr, otras
-Sergio Ramos | es, fr, otras
-Gerard Piqué | es, en | retirado
-Andrés Iniesta | es, otras | retirado
-Xavi Hernández = Xavi | es, otras | retirado
-Carles Puyol | es | retirado
-Iker Casillas | es, otras | retirado
-Raúl González = Raúl | es, de | retirado
-Fernando Torres = El Niño Torres | es, en, it | retirado
-David Villa | es, otras | retirado
-Gareth Bale | en, es | retirado
-Thibaut Courtois | es, en
-Marc-André ter Stegen | de, es
-Luis Suárez | es, en, otras
-Zinedine Zidane | es, it, fr | retirado
-Ronaldinho | es, it, fr, otras | retirado
-Ronaldo Nazário = Ronaldo | es, it, otras | retirado
-David Beckham | en, es, it, fr, otras | retirado
-Diego Maradona | es, it, otras | retirado
-Pelé | otras | retirado
-Johan Cruyff | es, otras | retirado
-Roberto Carlos | es, it, otras | retirado
-Kaká | it, es | retirado
-Luís Figo | es, it, otras | retirado
-Zlatan Ibrahimović = Zlatan, Ibra | it, fr, es, en, otras | retirado
-Thierry Henry | en, es, fr, it, otras | retirado
-Samuel Eto'o | es, it, en | retirado
-Mohamed Salah | en, it
-Sadio Mané | en, de, otras
-Harry Kane | en, de
-Kevin De Bruyne = Bruyne | en, de, it
-Marcelo | es, otras | retirado
-Dani Alves | es, it, fr | retirado
-Jordi Alba | es, otras | retirado
-Sergio Busquets | es, otras | retirado
-Dani Carvajal | es, de
-Fede Valverde = Federico Valverde | es
-Julián Álvarez | en, es, otras
-Álvaro Morata | es, en, it
-Dani Olmo | es, de, otras
-Ousmane Dembélé | fr, de, es
-Achraf Hakimi = Achraf | fr, it, de, es
-Virgil van Dijk = Dijk | en, otras
-Manuel Neuer | de
-Gianluigi Buffon = Gigi Buffon | it, fr | retirado
-Paul Pogba | en, it, fr
-Wayne Rooney | en, otras | retirado
-Ángel Di María | es, fr, en, it, otras
-James Rodríguez = James | es, de, en, fr, otras
-Isco | es
-Marco Asensio | es, fr, en
-Unai Simón | es
-Dibu Martínez = Emiliano Martínez, Dibu | en, es
+Lionel Messi = Leo Messi | es, fr, otras | #1
+Cristiano Ronaldo = Cristiano, CR7 | es, en, it, otras | #2
+Kylian Mbappé | fr, es | #3
+Erling Haaland | en, de, otras | #4
+Vinícius Júnior = Vinícius, Vini, Vini Jr, Vinícius Jr | es | #5
+Jude Bellingham | de, es | #6
+Lamine Yamal = Lamine | es | #7
+Neymar Jr = Neymar | es, fr, otras | #8
+Robert Lewandowski | de, es | #9
+Harry Kane | en, de | #10
+Mohamed Salah | en, it | #11
+Kevin De Bruyne = Bruyne | en, de, it | #12
+Luka Modrić | es, en, it | #13
+Rodri = Rodrigo Hernández, Rodri Hernández | es, en | #14
+Pedri = Pedri González | es | #15
+Gavi | es | #16
+Antoine Griezmann | es | #17
+Thibaut Courtois | es, en | #18
+Virgil van Dijk = Dijk | en, otras | #19
+Phil Foden | en | #20
+Bukayo Saka | en | #21
+Cole Palmer | en | #22
+Federico Valverde = Fede Valverde | es, otras | #23
+Lautaro Martínez = Lautaro | it, otras | #24
+Julián Álvarez | en, es, otras | #25
+Emiliano Martínez = Dibu Martínez, Dibu | es, en | #26
+Ángel Di María | es, fr, en, it, otras | #27
+Luis Suárez | es, en, otras | #28
+Karim Benzema | es, fr, otras | #29
+N'Golo Kanté | en, fr, otras | #30
+Sadio Mané | en, de, otras | #31
+Son Heung-min = Son, Heung-min Son | en, de, otras | #32
+Bruno Fernandes | en, it, otras | #33
+Bernardo Silva | en, fr, otras | #34
+Raphinha | es, en, fr | #35
+Ousmane Dembélé | fr, de, es | #36
+Marcus Rashford | es, en | #37
+Trent Alexander-Arnold = Trent, Alexander Arnold, Arnold | en, es | #38
+Achraf Hakimi = Achraf | fr, it, de, es | #39
+Alphonso Davies | de, otras | #40
+Jamal Musiala | de | #41
+Florian Wirtz | de, en | #42
+Nico Williams | es | #43
+Dani Carvajal | es, de | #44
+Marc-André ter Stegen | de, es | #45
+Manuel Neuer | de | #46
+Jan Oblak | es, otras | #47
+Alisson Becker = Alisson | en, it, otras | #48
+Ederson | en, otras | #49
+Gianluigi Donnarumma | it, fr, en | #50
+Paulo Dybala | it, otras | #51
+Rodrigo De Paul | es, it, otras | #52
+Enzo Fernández | en, otras | #53
+Alexis Mac Allister = Mac Allister | en, otras | #54
+Martin Ødegaard = Odegaard, Martin Odegaard | en, es | #55
+Declan Rice | en | #56
+Jack Grealish | en | #57
+Rafael Leão = Rafa Leão | it, fr | #58
+Victor Osimhen | it, fr, otras | #59
+Khvicha Kvaratskhelia = Kvara | it, fr | #60
+Rodrygo Goes = Rodrygo | es, otras | #61
+Eduardo Camavinga | es, fr | #62
+Aurélien Tchouaméni | es, fr | #63
+Antonio Rüdiger | es, en, it, de | #64
+William Saliba | en, fr | #65
+Rúben Dias | en, otras | #66
+Theo Hernández = Theo | es, it, otras | #67
+Marquinhos | it, fr, otras | #68
+Joshua Kimmich | de | #69
+Thomas Müller | de, otras | #70
+Marco Reus | de, otras | #71
+Sergio Busquets | es, otras | retirado | #72
+Jordi Alba | es, otras | retirado | #73
+Gerard Piqué | es, en | retirado | #74
+Sergio Ramos | es, fr, otras | #75
+Marcelo | es, otras | retirado | #76
+Pepe | es, otras | retirado | #77
+Toni Kroos | de, es | retirado | #78
+Gareth Bale | en, es | retirado | #79
+Eden Hazard | en, es, fr | retirado | #80
+Paul Pogba | en, it, fr | #81
+Zlatan Ibrahimović = Zlatan, Ibra | it, fr, es, en, otras | retirado | #82
+James Rodríguez = James | es, de, en, fr, otras | #83
+Keylor Navas | es, fr, en, otras | #84
+Guillermo Ochoa = Memo Ochoa | es, it, fr, otras | #85
+Pelé | otras | retirado | #86
+Diego Maradona | es, it, otras | retirado | #87
+Johan Cruyff | es, otras | retirado | #88
+Alfredo Di Stéfano | es, otras | retirado | #89
+Franz Beckenbauer | de, otras | retirado | #90
+Zinedine Zidane | es, it, fr | retirado | #91
+Ronaldo Nazário = Ronaldo | es, it, otras | retirado | #92
+Ronaldinho | es, it, fr, otras | retirado | #93
+Thierry Henry | en, es, fr, it, otras | retirado | #94
+Andrés Iniesta | es, otras | retirado | #95
+Xavi Hernández = Xavi | es, otras | retirado | #96
+Iker Casillas | es, otras | retirado | #97
+Carles Puyol | es | retirado | #98
+David Beckham | en, es, it, fr, otras | retirado | #99
+Kaká | it, es | retirado | #100
+Paolo Maldini | it | retirado | #101
+Gianluigi Buffon = Gigi Buffon | it, fr | retirado | #102
+Francesco Totti | it | retirado | #103
+Andrea Pirlo | it, otras | retirado | #104
+Roberto Carlos | es, it, otras | retirado | #105
+Cafú | it, otras | retirado | #106
+Rivaldo | es, it | retirado | #107
+Romário | es, otras | retirado | #108
+Roberto Baggio | it | retirado | #109
+Alessandro Del Piero | it | retirado | #110
+Fabio Cannavaro | it, es | retirado | #111
+Raúl González = Raúl | es, de | retirado | #112
+Fernando Torres = El Niño Torres | es, en, it | retirado | #113
+David Villa | es, otras | retirado | #114
+Wayne Rooney | en, otras | retirado | #115
+Steven Gerrard | en, otras | retirado | #116
+Frank Lampard | en | retirado | #117
+Didier Drogba | en, fr, otras | retirado | #118
+Samuel Eto'o | es, it, en | retirado | #119
+Arjen Robben | de, es, en, otras | retirado | #120
+Franck Ribéry | de, fr, it | retirado | #121
+Wesley Sneijder | es, it, otras | retirado | #122
+Robin van Persie = Persie | en, otras | retirado | #123
+Ruud van Nistelrooy = Nistelrooy | en, es, de, otras | retirado | #124
+Dennis Bergkamp | en, it, otras | retirado | #125
+Marco van Basten = Basten | it, otras | retirado | #126
+Ruud Gullit | en, it, otras | retirado | #127
+Luis Figo | es, it, otras | retirado | #128
+Eusébio | otras | retirado | #129
+Ferenc Puskás | es, otras | retirado | #130
+Lev Yashin | otras | retirado | #131
+George Best | en, otras | retirado | #132
+Bobby Charlton | en | retirado | #133
+Michel Platini | it, fr | retirado | #134
+Gerd Müller = Torpedo Müller | de | retirado | #135
+Lothar Matthäus | it, de, otras | retirado | #136
+Oliver Kahn | de | retirado | #137
+Philipp Lahm | de | retirado | #138
+Bastian Schweinsteiger | de, en | retirado | #139
+Mesut Özil | de, es, en, otras | retirado | #140
+Cesc Fàbregas = Cesc | es, en, fr | retirado | #141
+David Silva | es, en | retirado | #142
+Xabi Alonso | es, en, de | retirado | #143
+Sergio Agüero = Kun Agüero, Kun | es, en, otras | retirado | #144
+Carlos Tévez | en, it, otras | retirado | #145
+Javier Mascherano | es, en, otras | retirado | #146
+Diego Forlán | es, en, it | retirado | #147
+Edinson Cavani | fr, it, en, otras | #148
+Radamel Falcao | es, fr, en, otras | #149
+Arturo Vidal | es, it, de, otras | #150
+Alexis Sánchez | en, es, it, fr | #151
+Dani Alves | es, it, fr | retirado | #152
+Petr Čech | en, fr | retirado | #153
+Edwin van der Sar = Sar | en, it, otras | retirado | #154
+Peter Schmeichel | en, otras | retirado | #155
+Roy Keane | en, otras | retirado | #156
+Paul Scholes | en | retirado | #157
+Ryan Giggs | en | retirado | #158
+Rio Ferdinand | en | retirado | #159
+John Terry | en | retirado | #160
+Ashley Cole | en, it, otras | retirado | #161
+Patrick Vieira | en, it | retirado | #162
+Claude Makélélé | es, en, fr | retirado | #163
+Eric Cantona | en, fr | retirado | #164
+Gabriel Batistuta | it, otras | retirado | #165
+Juan Román Riquelme | es, otras | retirado | #166
+Hugo Sánchez | es, otras | retirado | #167
 
 ## Jugadores | medio
-Cole Palmer | en
-Bukayo Saka | en
-Phil Foden | en
-Declan Rice | en
-Martin Ødegaard = Odegaard, Martin Odegaard | en, es
-Florian Wirtz | de, en
-Jamal Musiala | de
-Michael Olise | de, en
-Désiré Doué | fr
-Vitinha | fr, otras
-João Neves | fr, otras
-Khvicha Kvaratskhelia = Kvara | it, fr
-Nuno Mendes | fr, otras
-Bruno Fernandes | en, it, otras
-Bernardo Silva | en, fr, otras
-Rúben Dias | en, otras
-João Félix | es, en, otras, it
-Rafael Leão = Rafa Leão | it, fr
-Lautaro Martínez = Lautaro | it, otras
-Nicolò Barella | it
-Federico Chiesa | it, en
-Gianluigi Donnarumma | it, fr, en
-Victor Osimhen | it, fr, otras
-Alexander Isak | en, es
-Viktor Gyökeres | en, otras
-Son Heung-min = Son, Heung-min Son | en, de, otras
-N'Golo Kanté | en, fr, otras
-Casemiro | es, en
-Rodrygo | es
-Endrick | es, fr
-Éder Militão | es, otras
-Antonio Rüdiger | es, en, it, de
-David Alaba | es, de
-Aurélien Tchouaméni | es, fr
-Eduardo Camavinga | es, fr
-Arda Güler | es, otras
-Dean Huijsen | es, en, it
-Trent Alexander-Arnold = Trent, Alexander Arnold, Arnold | en, es
-Pau Cubarsí | es
-Ronald Araújo | es
-Jules Koundé | es, fr
-Alejandro Balde | es
-Ferran Torres | es, en
-Fermín López = Fermín | es
-Frenkie de Jong = De Jong, Frenkie | es, otras
-Ansu Fati | es, en, fr
-Mikel Oyarzabal | es
-Mikel Merino | es, en, de
-Martín Zubimendi | es, en
-Fabián Ruiz = Fabián | es, it, fr
-Marc Cucurella | es, en
-Aymeric Laporte | es, en, otras
-Iñaki Williams | es
-Iago Aspas | es, en
-Koke | es
-Saúl Ñíguez = Saúl | es, en, otras
-Jan Oblak | es, otras
-José María Giménez = Josema Giménez | es
-Diego Godín | es, it | retirado
-Diego Costa | es, en
-Joaquín | es, it | retirado
-Jesús Navas | es, en | retirado
-David Silva | es, en | retirado
-Cesc Fàbregas = Cesc | es, en, fr | retirado
-Xabi Alonso | es, en, de | retirado
-Pedro Rodríguez = Pedro | es, en, it
-Juan Mata | es, en, otras
-Fernando Llorente | es, it, en | retirado
-Santi Cazorla | es, en
-Fernando Hierro | es, en | retirado
-Pep Guardiola | es, it | retirado
-Luis Enrique | es | retirado
-Michael Laudrup | es, it, otras | retirado
-Hristo Stoichkov | es, it, otras | retirado
-Rivaldo | es, it | retirado
-Romário | es, otras | retirado
-Cafú | it, otras | retirado
-Paolo Maldini | it | retirado
-Francesco Totti | it | retirado
-Alessandro Del Piero | it | retirado
-Andrea Pirlo | it, otras | retirado
-Fabio Cannavaro | it, es | retirado
-Roberto Baggio | it | retirado
-Franz Beckenbauer | de, otras | retirado
-Gerd Müller = Torpedo Müller | de | retirado
-Thomas Müller | de, otras
-Bastian Schweinsteiger | de, en | retirado
-Philipp Lahm | de | retirado
-Miroslav Klose | de, it | retirado
-Mesut Özil | de, es, en, otras | retirado
-Marco Reus | de, otras
-Arjen Robben | de, es, en, otras | retirado
-Franck Ribéry | de, fr, it | retirado
-Wesley Sneijder | es, it, otras | retirado
-Robin van Persie = Persie | en, otras | retirado
-Ruud van Nistelrooy = Nistelrooy | en, es, de, otras | retirado
-Marco van Basten = Basten | it, otras | retirado
-Dennis Bergkamp | en, it, otras | retirado
-Clarence Seedorf | it, es, otras | retirado
-Patrick Kluivert | es, it, otras | retirado
-Didier Drogba | en, fr, otras | retirado
-Frank Lampard | en | retirado
-Steven Gerrard | en, otras | retirado
-John Terry | en | retirado
-Rio Ferdinand | en | retirado
-Paul Scholes | en | retirado
-Ryan Giggs | en | retirado
-Michael Owen | en, es | retirado
-Alan Shearer | en | retirado
-Eric Cantona | en, fr | retirado
-Claude Makélélé | es, en, fr | retirado
-Patrick Vieira | en, it | retirado
-Petr Čech | en, fr | retirado
-Edwin van der Sar = Sar | en, it, otras | retirado
-Keylor Navas | es, fr, en, otras
-Oliver Kahn | de | retirado
-Lev Yashin | otras | retirado
-Alfredo Di Stéfano | es, otras | retirado
-Ferenc Puskás | es, otras | retirado
-Eusébio | otras | retirado
-George Best | en, otras | retirado
-Michel Platini | it, fr | retirado
-Mario Kempes | es, otras | retirado
-Gabriel Batistuta | it, otras | retirado
-Javier Zanetti | it, otras | retirado
-Juan Román Riquelme | es, otras | retirado
-Carlos Tévez | en, it, otras | retirado
-Kun Agüero = Sergio Agüero | en, es | retirado
-Gonzalo Higuaín | es, it, en, otras | retirado
-Edinson Cavani | fr, it, en, otras
-Diego Forlán | es, en, it | retirado
-Radamel Falcao | es, fr, en, otras
-Alexis Sánchez | en, es, it, fr
-Arturo Vidal | es, it, de, otras
-Ivan Rakitić | es, de | retirado
-Romelu Lukaku | en, it
-Eden Hazard | en, es, fr | retirado
-Olivier Giroud | en, it, fr, otras
-Hugo Sánchez | es, otras | retirado
-Mario Balotelli | it, en, fr
-Pepe | es, otras | retirado
-Riyad Mahrez | en, otras
-Pierre-Emerick Aubameyang | de, en, es, fr, otras
+Dani Olmo | es, de, otras | #168
+Fermín López = Fermín | es | #169
+Pau Cubarsí | es | #170
+Alejandro Balde | es | #171
+Jules Koundé | es, fr | #172
+Ronald Araújo | es | #173
+Frenkie de Jong = De Jong, Frenkie | es, otras | #174
+Ferran Torres | es, en | #175
+Robert Sánchez | en | #176
+Unai Simón | es | #177
+Mikel Oyarzabal | es | #178
+Mikel Merino | es, en, de | #179
+Martín Zubimendi | es, en | #180
+Iñaki Williams | es | #181
+Oihan Sancet | es | #182
+Álex Baena | es | #183
+Isco Alarcón = Isco | es | #184
+Iago Aspas | es, en | #185
+Borja Iglesias | es, de | #186
+Brahim Díaz = Brahim | es, en, it | #187
+Arda Güler | es, otras | #188
+Endrick | es, fr | #189
+Éder Militão | es, otras | #190
+Ferland Mendy | es, fr | #191
+Fran García | es | #192
+David Alaba | es, de | #193
+Andriy Lunin | es, otras | #194
+Marcos Llorente | es | #195
+Koke | es | #196
+Rodrigo Riquelme = Roro Riquelme | es | #197
+Pablo Barrios | es | #198
+Samuel Lino | es, otras | #199
+José María Giménez = Josema Giménez | es | #200
+Robin Le Normand = Le Normand | es, fr | #201
+Alexander Sørloth | es, en, de, otras | #202
+Conor Gallagher | es, en | #203
+Takefusa Kubo = Take Kubo | es, otras | #204
+Brais Méndez | es | #205
+Gerard Moreno | es | #206
+Dani Parejo | es, en | #207
+Ayoze Pérez = Ayoze | es, en | #208
+Giovani Lo Celso = Lo Celso | es, en, fr, otras | #209
+Antony | es, en, otras | #210
+Marc Cucurella | es, en | #211
+Pedro Porro | es, en, otras | #212
+Pau Torres | es, en | #213
+Kai Havertz | en, de | #214
+Gabriel Jesus | en, otras | #215
+Gabriel Martinelli | en, otras | #216
+Leandro Trossard | en, otras | #217
+Ben White | en | #218
+Gabriel Magalhães = Gabriel | en, fr, otras | #219
+David Raya | en | #220
+Jurriën Timber | en, otras | #221
+Riccardo Calafiori | en, it, otras | #222
+Moisés Caicedo | en, otras | #223
+Nicolas Jackson | es, en, de | #224
+Christopher Nkunku | en, it, de, fr | #225
+Reece James | en | #226
+Levi Colwill | en | #227
+Jadon Sancho | en, de | #228
+Pedro Neto | en, it, otras | #229
+Noni Madueke | en, otras | #230
+Luis Díaz = Lucho Díaz | en, de, otras | #231
+Cody Gakpo | en, otras | #232
+Darwin Núñez = Darwin | es, en, otras | #233
+Diogo Jota = Jota | en, otras | #234
+Dominik Szoboszlai | en, de, otras | #235
+Ryan Gravenberch | en, de, otras | #236
+Ibrahima Konaté | en, de, fr | #237
+Andrew Robertson = Andy Robertson | en, otras | #238
+Curtis Jones | en | #239
+Harvey Elliott | en | #240
+Joško Gvardiol | en, de, otras | #241
+John Stones | en | #242
+Nathan Aké | en | #243
+Kyle Walker | en, it | #244
+Mateo Kovačić | es, en, it, otras | #245
+İlkay Gündoğan | es, en, de, otras | #246
+Jérémy Doku | en, fr, otras | #247
+Savinho = Sávio | es, en, otras | #248
+Matheus Nunes | en, otras | #249
+Rico Lewis | en | #250
+Lisandro Martínez = Licha Martínez | en, otras | #251
+Matthijs de Ligt = De Ligt | en, it, de, otras | #252
+Kobbie Mainoo | en | #253
+Alejandro Garnacho | en | #254
+Rasmus Højlund | en, it, otras | #255
+Casemiro | es, en | #256
+Christian Eriksen | en, it, de, otras | #257
+Luke Shaw | en | #258
+Diogo Dalot | en, it, otras | #259
+André Onana | en, it, otras | #260
+Cristian Romero = Cuti Romero | en, it, otras | #261
+Micky van de Ven = Van de Ven | en, de, otras | #262
+James Maddison | en, otras | #263
+Dejan Kulusevski | en, it | #264
+Dominic Solanke | en, otras | #265
+Richarlison | en, otras | #266
+Brennan Johnson | en | #267
+Alexander Isak | en, es | #268
+Bruno Guimarães | en, fr, otras | #269
+Sandro Tonali | en, it | #270
+Anthony Gordon | en | #271
+Kieran Trippier | es, en | #272
+Nick Pope | en | #273
+Ollie Watkins | en | #274
+Morgan Rogers | en | #275
+Amadou Onana | en, de, fr | #276
+Youri Tielemans | en, fr, otras | #277
+Leon Bailey | en, it, de, otras | #278
+Lucas Paquetá | en, it, fr, otras | #279
+Jarrod Bowen | en | #280
+Mohammed Kudus | en, otras | #281
+Eberechi Eze | en | #282
+Jean-Philippe Mateta | en, de, fr | #283
+Kaoru Mitoma | en, otras | #284
+João Pedro | en, otras | #285
+Matheus Cunha | es, en, de, otras | #286
+Bryan Mbeumo | en, fr | #287
+Yoane Wissa | en, fr | #288
+Jamie Vardy | en, it | #289
+Jordan Pickford | en | #290
+Dominic Calvert-Lewin | en | #291
+Antonee Robinson | en | #292
+Raúl Jiménez | es, en, otras | #293
+Nicolò Barella | it | #294
+Alessandro Bastoni | it | #295
+Federico Dimarco | it, otras | #296
+Hakan Çalhanoğlu | it, de | #297
+Marcus Thuram | it, de, fr | #298
+Benjamin Pavard | it, de, fr | #299
+Denzel Dumfries | it, otras | #300
+Yann Sommer | it, de, otras | #301
+Davide Frattesi | it | #302
+Mike Maignan | it, fr | #303
+Christian Pulisic | en, it, de | #304
+Tijjani Reijnders | en, it, otras | #305
+Fikayo Tomori | en, it | #306
+Álvaro Morata | es, en, it | #307
+Tammy Abraham | en, it, otras | #308
+Dušan Vlahović | it, otras | #309
+Kenan Yıldız | it | #310
+Gleison Bremer = Bremer | it, otras | #311
+Teun Koopmeiners | it, otras | #312
+Weston McKennie | en, it, de | #313
+Manuel Locatelli | it | #314
+Federico Chiesa | it, en | #315
+Romelu Lukaku | en, it | #316
+Scott McTominay | en, it | #317
+André-Frank Zambo Anguissa = Anguissa, Zambo Anguissa | es, en, it, fr | #318
+Stanislav Lobotka | es, it, otras | #319
+Giovanni Di Lorenzo = Di Lorenzo | it | #320
+Ademola Lookman | en, it, de | #321
+Charles De Ketelaere = De Ketelaere | it, otras | #322
+Éderson (Atalanta) = Éderson | it, otras | #323
+Mateo Retegui | it, otras | #324
+Gianluca Scamacca | en, it, otras | #325
+Artem Dovbyk | es, it, otras | #326
+Mats Hummels | it, de | retirado | #327
+Leandro Paredes | it, fr, otras | #328
+Lorenzo Pellegrini | it | #329
+Ciro Immobile | es, it, de, fr, otras | #330
+Sergej Milinković-Savić = Milinković-Savić, Milinkovic | it, otras | #331
+Leroy Sané | en, de, otras | #332
+Serge Gnabry | en, de | #333
+Kingsley Coman | it, de, fr, otras | #334
+Michael Olise | de, en | #335
+Dayot Upamecano | de, otras | #336
+Kim Min-jae = Kim | it, de, otras | #337
+Leon Goretzka | de | #338
+Aleksandar Pavlović | de | #339
+João Palhinha = Palhinha | en, de, otras | #340
+Jeremie Frimpong | en, de, otras | #341
+Alejandro Grimaldo | de, otras | #342
+Granit Xhaka | en, de, otras | #343
+Jonathan Tah | de | #344
+Victor Boniface | de, otras | #345
+Patrik Schick | it, de, otras | #346
+Exequiel Palacios | de, otras | #347
+Serhou Guirassy | de, fr | #348
+Karim Adeyemi | de, otras | #349
+Julian Brandt | de | #350
+Nico Schlotterbeck | de | #351
+Gregor Kobel | de | #352
+Marcel Sabitzer | en, de, otras | #353
+Emre Can | en, it, de | #354
+Xavi Simons | en, de, fr, otras | #355
+Benjamin Šeško | en, de, otras | #356
+Loïs Openda | it, de, fr, otras | #357
+Castello Lukeba | de, fr | #358
+Omar Marmoush | en, de | #359
+Vitinha | fr, otras | #360
+João Neves | fr, otras | #361
+Fabián Ruiz = Fabián | es, it, fr | #362
+Bradley Barcola | fr | #363
+Désiré Doué | fr | #364
+Warren Zaïre-Emery = Zaïre-Emery | fr | #365
+Nuno Mendes | fr, otras | #366
+Willian Pacho | de, fr, otras | #367
+Gonçalo Ramos | fr, otras | #368
+Randal Kolo Muani = Kolo Muani | en, it, de, fr | #369
+Kang-in Lee = Lee Kang-in | es, fr | #370
+Mason Greenwood | es, en, fr | #371
+Adrien Rabiot | it, fr | #372
+Pierre-Emerick Aubameyang | de, en, es, fr, otras | #373
+Alexandre Lacazette | en, fr, otras | #374
+Jonathan David | it, fr, otras | #375
+Rayan Cherki | en, fr | #376
+Viktor Gyökeres | en, otras | #377
+Ángel Correa = Angelito Correa | es, otras | #378
+Riyad Mahrez | en, otras | #379
+Roberto Firmino | en, de, otras | #380
+Fabinho | en, fr, otras | #381
+Rúben Neves | en, otras | #382
+Aleksandar Mitrović | en, otras | #383
+Kalidou Koulibaly | en, it, fr, otras | #384
+Marcelo Brozović | it, otras | #385
+Aymeric Laporte | es, en, otras | #386
+Nacho Fernández = Nacho | es, otras | #387
+Moussa Diaby | en, de, fr, otras | #388
+Ivan Toney | en, otras | #389
+Yannick Carrasco = Ferreira Carrasco | es, fr, otras | #390
+Anderson Talisca = Talisca | otras | #391
+Mauro Icardi | it, fr, otras | #392
+Dries Mertens | it, otras | retirado | #393
+Edin Džeko | en, it, de, otras | #394
+Dušan Tadić | en, otras | #395
+Hirving Lozano = Chucky Lozano | it, otras | #396
+Santiago Giménez = Santi Giménez | it, otras | #397
+Christian Benteke | en, otras | #398
+Lorenzo Insigne | it, otras | #399
+Federico Bernardeschi | it, otras | #400
+Olivier Giroud | en, it, fr, otras | #401
+Hugo Lloris | en, fr, otras | #402
+Thiago Silva | en, it, fr, otras | #403
+Memphis Depay = Memphis | es, en, fr, otras | #404
+Philippe Coutinho | es, en, it, de, otras | #405
+Dimitri Payet | fr, en | #406
+Lucas Moura | en, fr, otras | #407
+Hulk | otras | #408
+Gabriel Barbosa = Gabigol | it, otras | #409
+Estêvão = Estevao Willian | en, otras | #410
+Franco Mastantuono | es, otras | #411
+Claudio Echeverri = Diablito Echeverri | es, en, de, otras | #412
+Diogo Costa | otras | #413
+António Silva | otras | #414
+Gonçalo Inácio | otras | #415
+Geovany Quenda | otras | #416
+Samu Aghehowa = Samu, Samu Omorodion | es, otras | #417
+Dean Huijsen | es, en, it | #418
+Milos Kerkez | en, otras | #419
+Liam Delap | en | #420
+Ethan Nwaneri | en | #421
+Myles Lewis-Skelly = Lewis-Skelly | en | #422
+Giorgio Chiellini | it, otras | retirado | #423
+Leonardo Bonucci | it, de, otras | retirado | #424
+Andrea Barzagli | it, de | retirado | #425
+Daniele De Rossi = De Rossi | it, otras | retirado | #426
+Claudio Marchisio | it, otras | retirado | #427
+Gennaro Gattuso | it, otras | retirado | #428
+Filippo Inzaghi = Pippo Inzaghi | it | retirado | #429
+Alessandro Nesta | it, otras | retirado | #430
+Gianluca Zambrotta | es, it | retirado | #431
+Marco Materazzi | it, en | retirado | #432
+Luca Toni | it, de | retirado | #433
+Antonio Di Natale | it | retirado | #434
+Diego Milito | es, it, otras | retirado | #435
+Javier Zanetti | it, otras | retirado | #436
+Esteban Cambiasso = Cuchu Cambiasso | es, en, it, otras | retirado | #437
+Hernán Crespo | en, it, otras | retirado | #439
+Juan Sebastián Verón = La Brujita Verón | en, it, otras | retirado | #440
+Pablo Aimar | es, otras | retirado | #441
+Javier Saviola | es, otras | retirado | #442
+Gonzalo Higuaín | es, it, en, otras | retirado | #443
+Ezequiel Lavezzi = Pocho Lavezzi | it, fr, otras | retirado | #444
+Fernando Gago | es, it, otras | retirado | #445
+Éver Banega | es, it, otras | #446
+Carlos Valderrama = Pibe Valderrama, El Pibe | es, fr, otras | retirado | #447
+Juan Cuadrado | en, it, otras | #449
+Iván Córdoba | it, otras | retirado | #450
+Claudio Pizarro | de, en | retirado | #451
+Paolo Guerrero | de, otras | #452
+Jefferson Farfán | de, otras | retirado | #453
+Diego Godín | es, it | retirado | #454
+Rafa Márquez = Rafael Márquez | es, it, fr, otras | retirado | #456
+Javier Hernández (Chicharito) = Chicharito, Chicharito Hernández | es, en, de, otras | #457
+Carlos Vela | es, en, otras | retirado | #458
+Andrés Guardado | es, de, otras | retirado | #459
+Giovani dos Santos = Gio dos Santos | es, en, otras | retirado | #460
+Claudio Bravo | es, en, otras | retirado | #461
+Gary Medel | es, en, it, otras | #462
+Iván Zamorano | es, it | retirado | #463
+Antonio Valencia | es, en, otras | retirado | #466
+Clint Dempsey | en, otras | retirado | #468
+Landon Donovan | en, de, otras | retirado | #469
+Tim Howard | en, otras | retirado | #470
+Yaya Touré | es, en, fr, otras | retirado | #471
+Kolo Touré | en, otras | retirado | #472
+Michael Essien | es, en, it, fr, otras | retirado | #473
+Emmanuel Adebayor | en, fr, es | retirado | #474
+Jay-Jay Okocha | en, fr, de | retirado | #475
+Gervinho | en, it, fr, otras | retirado | #478
+Seydou Keita | es, it, fr, otras | retirado | #479
+Frédéric Kanouté | es, en, fr | retirado | #480
+Mehdi Benatia = Medhi Benatia | it, de, fr, otras | retirado | #481
+Park Ji-sung = Ji-sung Park | en, otras | retirado | #482
+Shinji Kagawa | es, en, de, otras | #483
+Keisuke Honda | it, otras | retirado | #484
+Hidetoshi Nakata | it, en | retirado | #485
+Tim Cahill | en, otras | retirado | #486
+Harry Kewell | en, otras | retirado | #488
+Miroslav Klose | de, it | retirado | #489
+Michael Ballack | en, de | retirado | #490
+Mario Gómez | de, it, otras | retirado | #491
+Lukas Podolski | de, en, it, otras | #492
+Mario Götze | de, otras | #493
+Sami Khedira | es, it, de | retirado | #494
+Jérôme Boateng | en, it, de, fr, otras | retirado | #495
+Per Mertesacker | en, de | retirado | #496
+Benedikt Höwedes | it, de, otras | retirado | #497
+Jens Lehmann | en, it, de | retirado | #498
+Clarence Seedorf | it, es, otras | retirado | #501
+Edgar Davids | es, en, it, otras | retirado | #502
+Jaap Stam | en, it, otras | retirado | #503
+Patrick Kluivert | es, it, otras | retirado | #504
+Marc Overmars | es, en, otras | retirado | #505
+Giovanni van Bronckhorst = Bronckhorst, Gio | es, en, otras | retirado | #507
+Rafael van der Vaart = Van der Vaart | es, en, de, otras | retirado | #508
+Dirk Kuyt | en, otras | retirado | #509
+Klaas-Jan Huntelaar | es, it, de, otras | retirado | #510
+Nigel de Jong = De Jong | en, it, de, otras | retirado | #511
+Vincent Kompany | en, de, otras | retirado | #513
+Mousa Dembélé | en, otras | retirado | #514
+Marouane Fellaini | en, otras | retirado | #515
+Jan Vertonghen | en, otras | retirado | #516
+Toby Alderweireld | es, en, otras | retirado | #517
+Thomas Vermaelen | en, es, otras | retirado | #518
+Radja Nainggolan | it, otras | #519
+Nemanja Vidić | en, it, otras | retirado | #520
+Branislav Ivanović | en, otras | retirado | #521
+Aleksandar Kolarov | en, it, otras | retirado | #523
+Nemanja Matić | en, it, fr, otras | #524
+Mario Mandžukić | es, it, de, otras | retirado | #525
+Ivan Rakitić | es, de | retirado | #526
+Ivan Perišić | en, it, de, otras | #527
+Davor Šuker | es, en, de, otras | retirado | #529
+Pavel Nedvěd | it, otras | retirado | #532
+Tomáš Rosický | en, de | retirado | #533
+Marek Hamšík | it, otras | retirado | #536
+Martin Škrtel | en, otras | retirado | #537
+Andriy Shevchenko = Sheva | en, it, otras | retirado | #539
+Andrey Arshavin | en, otras | retirado | #541
+Igor Akinfeev | otras | #543
+Henrik Larsson | es, en, otras | retirado | #544
+Freddie Ljungberg | en, otras | retirado | #545
+Michael Laudrup | es, it, otras | retirado | #546
+Ole Gunnar Solskjær | en, otras | retirado | #550
+John Arne Riise | en, it, fr, otras | retirado | #551
+Jari Litmanen | es, en, otras | retirado | #553
+Eiður Guðjohnsen = Gudjohnsen, Eidur Gudjohnsen | es, en | retirado | #554
+Gareth Southgate | en | retirado | #555
+Michael Owen | en, es | retirado | #556
+Alan Shearer | en | retirado | #557
+Gary Neville | en | retirado | #558
+Jamie Carragher | en | retirado | #559
+Sol Campbell | en | retirado | #560
+Ledley King | en | retirado | #561
+Peter Crouch | en | retirado | #563
+Jermain Defoe | en, otras | retirado | #564
+Theo Walcott | en | retirado | #565
+Daniel Sturridge | en, otras | retirado | #566
+Adam Lallana | en | retirado | #567
+Jordan Henderson | en, otras | #568
+James Milner | en | #569
+Danny Welbeck | en | #570
+Raheem Sterling | en | #571
+Dele Alli = Dele | en, it, otras | #572
+Robbie Keane | en, it, otras | retirado | #573
+Steve McManaman | es, en | retirado | #577
+Deco | es, en, otras | retirado | #583
+Ricardo Carvalho | es, en, fr, otras | retirado | #584
+Rui Costa | it, otras | retirado | #585
+Nani | es, en, it, otras | retirado | #587
+Ricardo Quaresma | es, it, en, otras | #588
+João Moutinho | en, fr, otras | #589
+Fábio Coentrão | es, fr, otras | retirado | #590
+Tiago Mendes = Tiago | es, en, it, fr, otras | retirado | #592
+Fernando Morientes | es, fr, en | retirado | #594
+Guti | es | retirado | #595
+Míchel Salgado | es, en | retirado | #596
+Iván Helguera | es | retirado | #597
+Santiago Cañizares | es | retirado | #598
+Joaquín Sánchez = Joaquín | es, it | retirado | #599
+Rubén Baraja | es | retirado | #601
+Gaizka Mendieta | es, it, en | retirado | #603
+Marcos Senna | es | retirado | #604
+Santi Cazorla | es, en | #605
+Juan Mata | es, en, otras | #606
+Pedro Rodríguez = Pedro | es, en, it | #607
+Jesús Navas | es, en | retirado | #608
+Álvaro Negredo | es, en, otras | retirado | #609
+Fernando Llorente | es, it, en | retirado | #610
+Aritz Aduriz | es | retirado | #611
+Raúl García | es | retirado | #612
+Diego Costa | es, en | #613
+Juanfran Torres = Juanfran | es, otras | retirado | #614
+Filipe Luís | es, en, otras | retirado | #615
+Gabi Fernández = Gabi | es, otras | retirado | #616
+Víctor Valdés | es, en, otras | retirado | #617
+Pepe Reina | es, en, it, de | #618
+Joan Capdevila | es | retirado | #619
+Carlos Marchena | es, otras | retirado | #620
+Raúl Albiol | es, it, otras | #621
+César Azpilicueta | es, en, fr | #622
+Nacho Monreal | es, en | retirado | #623
+Ander Herrera | es, en, fr, otras | #624
+Thiago Alcántara = Thiago | es, en, de | retirado | #625
+Bojan Krkić = Bojan | es, it, en | retirado | #626
+Gerard Deulofeu | es, en, it | #627
+Jesé Rodríguez = Jesé | es, en, fr, otras | #628
+Lilian Thuram | es, it, fr | retirado | #629
+Marcel Desailly | en, it, fr, otras | retirado | #630
+Bixente Lizarazu | es, de, fr | retirado | #631
+Laurent Blanc | es, en, it, fr | retirado | #632
+Fabien Barthez | en, fr | retirado | #633
+Robert Pirès | es, en, fr, otras | retirado | #634
+David Trezeguet | es, it, fr, otras | retirado | #636
+Nicolas Anelka | es, en, it, fr, otras | retirado | #637
+Patrice Evra | en, it, fr | retirado | #638
+Bacary Sagna | en, it, fr, otras | retirado | #639
+Éric Abidal | es, fr, otras | retirado | #640
+Hatem Ben Arfa = Ben Arfa | es, en, fr | retirado | #644
+Samir Nasri | es, en, fr, otras | retirado | #645
+Blaise Matuidi | it, fr, otras | retirado | #646
+Raphaël Varane | es, en, it, fr | retirado | #647
+Samuel Umtiti | es, it, fr | retirado | #648
+Adil Rami | es, it, fr, otras | retirado | #649
+Steve Mandanda | en, fr | retirado | #650
+Adriano Imperador = Adriano, Adriano Leite | it, otras | retirado | #651
+Robinho | es, en, it, otras | retirado | #652
+Alexandre Pato = Pato | es, en, it, otras | #653
+Júlio César | en, it, otras | retirado | #654
+Maicon | en, it, fr, otras | retirado | #655
+Lúcio | it, de, otras | retirado | #656
+Gilberto Silva | en, otras | retirado | #658
+Juninho Pernambucano = Juninho | fr, otras | retirado | #659
+Zé Roberto | es, de, otras | retirado | #660
+Emerson | es, it, de, otras | retirado | #661
+Marcos | otras | retirado | #663
+Julio Baptista = La Bestia | es, en, it, otras | retirado | #668
+Ramires | en, otras | retirado | #670
+Willian | en, otras | #671
+David Luiz | en, fr, otras | #672
+Oscar = Óscar | en, otras | #673
+Fernandinho | en, otras | #674
+Paulinho | es, en, otras | retirado | #675
+Douglas Costa | it, de, otras | #676
+Alex Sandro | it, otras | #677
+Danilo | es, en, it, otras | #678
+Lucas Leiva | en, it, otras | retirado | #679
+Maxwell | es, it, fr, otras | retirado | #680
+Rafinha | es, it, de, fr, otras | #681
+Garrincha | otras | retirado | #682
+Zico | it, otras | retirado | #683
+Sócrates | it, otras | retirado | #684
+Rivellino = Rivelino | otras | retirado | #685
+Jairzinho | fr, otras | retirado | #686
+Carlos Alberto Torres = Carlos Alberto | otras | retirado | #688
+Franco Baresi | it | retirado | #694
+Paolo Rossi | it | retirado | #700
+Karl-Heinz Rummenigge | it, de, otras | retirado | #703
+Rudi Völler | it, de, fr | retirado | #710
+Kenny Dalglish | en, otras | retirado | #714
+Bobby Moore | en, otras | retirado | #718
+Gary Lineker | es, en, otras | retirado | #720
+John Barnes | en | retirado | #725
+Ian Wright | en, otras | retirado | #726
+Emilio Butragueño = El Buitre | es, otras | retirado | #727
+Luis Enrique | es | retirado | #728
+Pep Guardiola | es, it | retirado | #729
+Fernando Hierro | es, en | retirado | #730
+Andoni Zubizarreta = Zubi | es | retirado | #731
+Miguel Ángel Nadal = Nadal | es | retirado | #732
+Juanito | es | retirado | #734
+Paco Gento = Gento | es | retirado | #735
+Mario Kempes | es, otras | retirado | #740
+Jorge Valdano | es, otras | retirado | #742
+Hristo Stoichkov | es, it, otras | retirado | #748
+Gheorghe Hagi | es, it, otras | retirado | #749
+George Weah | en, it, fr, otras | retirado | #750
+Abedi Pelé = Abédi Pelé | it, de, fr, otras | retirado | #752
+Jean-Pierre Papin | it, de, fr, otras | retirado | #753
+Didier Deschamps | es, en, it, fr | retirado | #758
+Frank Rijkaard | es, it, otras | retirado | #764
+Ronald Koeman | es, otras | retirado | #765
 
 ## Jugadores | experto
-Walter Pandiani | es | retirado
-Diego Tristán | es | retirado
-Juan Carlos Valerón | es | retirado
-Djalminha | es | retirado
-Mauro Silva | es | retirado
-Donato | es | retirado
-Roy Makaay | es, de, otras | retirado
-Albert Luque | es, en | retirado
-Joan Capdevila | es | retirado
-Darko Kovačević | es, it | retirado
-Nihat Kahveci = Nihat | es, otras | retirado
-Valery Karpin | es, otras | retirado
-Gaizka Mendieta | es, it, en | retirado
-Claudio López = Piojo López | es, it | retirado
-John Carew | es, en | retirado
-Rubén Baraja | es | retirado
-David Albelda | es | retirado
-Pablo Aimar | es, otras | retirado
-Vicente Rodríguez = Vicente | es | retirado
-Miguel Ángel Angulo | es | retirado
-Santiago Cañizares | es | retirado
-Fernando Morientes | es, fr, en | retirado
-Guti | es | retirado
-Iván Helguera | es | retirado
-Francisco Pavón | es | retirado
-Thomas Gravesen | en, es | retirado
-Julien Faubert | es, en, fr | retirado
-Royston Drenthe | es, en, otras
-Antonio Cassano | it, es | retirado
-Javier Saviola | es, otras | retirado
-Fabio Rochemback | es, en, otras | retirado
-Gerard López | es, fr | retirado
-Oleguer Presas = Oleguer | es, otras | retirado
-Giovanni van Bronckhorst = Bronckhorst, Gio | es, en, otras | retirado
-Ludovic Giuly | es, fr, it | retirado
-Juliano Belletti | es, en | retirado
-Eiður Guðjohnsen = Gudjohnsen, Eidur Gudjohnsen | es, en | retirado
-Bojan Krkić = Bojan | es, it, en | retirado
-Alexander Hleb | en, de, es | retirado
-Dmytro Chygrynskiy = Chigrinski, Dmytro Chigrinski | es, otras | retirado
-Martin Braithwaite | es, fr, otras
-Kevin-Prince Boateng | it, de, es, en | retirado
-Thomas Vermaelen | en, es, otras | retirado
-Frédéric Kanouté | es, en, fr | retirado
-Luís Fabiano | es, otras | retirado
-Enzo Maresca | es, it | retirado
-Ivica Dragutinović | es, otras | retirado
-Andrés Palop | es | retirado
-Diego Capel | es, otras
-Renato Dirnei = Renato | es | retirado
-Denílson | es | retirado
-Ricardo Oliveira | es, it, otras
-Rubén Castro | es
-Alfonso Pérez = Alfonso | es, fr | retirado
-Finidi George = Finidi | es, en, otras | retirado
-Marcos Senna | es | retirado
-Santi Ezquerro | es | retirado
-Joseba Etxeberria | es | retirado
-Julen Guerrero | es | retirado
-Ismael Urzaiz | es | retirado
-Aritz Aduriz | es | retirado
-Fran Yeste | es | retirado
-Dani Güiza | es, otras | retirado
-Ariel Ibagaza | es, otras | retirado
-Savo Milošević | es, en, it | retirado
-Patxi Puñal | es | retirado
-Raúl García | es | retirado
-Kiki Musampa | es, otras | retirado
-Demis Nikolaidis | es, otras | retirado
-Kiko Narváez = Kiko | es | retirado
-Milinko Pantić | es, otras | retirado
-José Luis Caminero | es | retirado
-Juan Eduardo Esnáider | es, it | retirado
-Gus Poyet = Gustavo Poyet | es, en | retirado
-Aleksandr Mostovoi | es, otras | retirado
-Haim Revivo | es, otras | retirado
-Catanha | es | retirado
-Pedro Munitis | es | retirado
-Iván de la Peña = De la Peña, Peña | es, it, fr | retirado
-Raúl Tamudo | es | retirado
-Moisés Hurtado | es | retirado
-Sergio García | es | retirado
-Joan Verdú | es | retirado
-Coro | es | retirado
-Dani Osvaldo | it, en, es | retirado
-Walter Samuel | it, es | retirado
-Jon Dahl Tomasson | it, es, de, en | retirado
-Tomas Brolin | it, en | retirado
-Faustino Asprilla = Tino Asprilla | it, en, otras | retirado
-Jay-Jay Okocha | en, fr, de | retirado
-Nwankwo Kanu | en, it, otras | retirado
-Taribo West | it, en | retirado
-El Hadji Diouf | en, fr | retirado
-Papa Bouba Diop | en, fr | retirado
-Emmanuel Adebayor | en, fr, es | retirado
-Asamoah Gyan | fr, it, en, otras | retirado
-Stephen Appiah | it, otras | retirado
-Sulley Muntari | it, en | retirado
-Tomáš Rosický | en, de | retirado
-Vladimír Šmicer | en, fr | retirado
-Milan Baroš | en, fr, otras | retirado
-Jan Koller | de, fr, otras | retirado
-Karel Poborský | en, it, otras | retirado
-Marek Jankulovski | it | retirado
-Tim Cahill | en, otras | retirado
-Harry Kewell | en, otras | retirado
-Mark Viduka | en, otras | retirado
-Park Ji-sung = Ji-sung Park | en, otras | retirado
-Hidetoshi Nakata | it, en | retirado
-Shunsuke Nakamura | es, it, otras | retirado
-Ali Daei | de, otras | retirado
-Claudio Pizarro | de, en | retirado
-Jefferson Farfán | de, otras | retirado
-Nolberto Solano | en, otras | retirado
-Iván Zamorano | es, it | retirado
-Marcelo Salas | it, otras | retirado
-Iván Córdoba | it, otras | retirado
-Mario Yepes | it, fr, otras | retirado
-Álvaro Recoba = Chino Recoba | it, otras | retirado
-Darío Silva | es, it, en | retirado
-Christian Vieri | it, es, fr | retirado
-Marco Materazzi | it, en | retirado
-Antonio Di Natale | it | retirado
-Fabio Quagliarella | it | retirado
-Luca Toni | it, de | retirado
-Sebastian Giovinco | it, otras
-Simone Zaza | it, es, en
-Graziano Pellè | en, it, otras | retirado
-Adrian Mutu | it, en | retirado
-Goran Pandev | it, otras | retirado
-Kevin Kurányi | de, otras | retirado
-Carsten Jancker | de | retirado
-Bernd Schneider | de | retirado
-Mario Gómez | de, it, otras | retirado
-Lukas Podolski | de, en, it, otras
-Ricardo Quaresma | es, it, en, otras
-Hélder Postiga | es, en, otras | retirado
-Maniche | es, it, en, otras | retirado
-Hugo Viana | es, en, otras | retirado
-Abel Xavier | en, it, es, otras | retirado
-Peter Crouch | en | retirado
-Emile Heskey | en | retirado
-Rory Delap | en | retirado
-Adebayo Akinfenwa | en | retirado
-Michu | es, en, it | retirado
-Dimitri Payet | fr, en
-André-Pierre Gignac | fr, otras
-Wissam Ben Yedder = Ben Yedder, Yedder | es, fr
-Josip Iličić | it
-Marek Hamšík | it, otras | retirado
-Borja Iglesias | es, de
-Enes Ünal | es, en, otras
-Lucas Pérez | es, en, otras
-Sergi Darder | es
-Óscar Trejo | es, fr
-Jorge Molina | es
-Ángel Rodríguez = Ángel | es
-Ante Budimir | es
+Walter Samuel | it, es | retirado | #438
+Mario Yepes | it, fr, otras | retirado | #448
+Marcelo Salas | it, otras | retirado | #464
+Roque Santa Cruz | es, en, de, otras | #465
+Bryan Ruiz | es, en, otras | retirado | #467
+Nwankwo Kanu | en, it, otras | retirado | #476
+Frank de Boer = De Boer | es, otras | retirado | #506
+Dejan Stanković | it, otras | retirado | #522
+Darijo Srna | it, otras | retirado | #528
+Milan Baroš | en, fr, otras | retirado | #534
+Brian Laudrup | en, it, de, otras | retirado | #547
+Sami Hyypiä | en, de, otras | retirado | #552
+Joe Cole | en, fr, otras | retirado | #562
+Robbie Fowler | en, otras | retirado | #576
+David Seaman | en | retirado | #578
+Andy Cole | en | retirado | #580
+Simão Sabrosa = Simão | es, en, otras | retirado | #591
+Maniche | es, it, en, otras | retirado | #593
+David Albelda | es | retirado | #602
+William Gallas | en, fr, otras | retirado | #641
+Florent Malouda | en, fr, otras | retirado | #642
+Dida | it, otras | retirado | #662
+Denílson | es | retirado | #664
+Sonny Anderson | es, fr, otras | retirado | #666
+Luís Fabiano | es, otras | retirado | #667
+Paulo Roberto Falcão = Falcão | it, otras | retirado | #689
+Bebeto | es, otras | retirado | #690
+Dunga | it, de, otras | retirado | #691
+Cláudio Taffarel | it, otras | retirado | #692
+Uli Hoeneß | de | retirado | #706
+Bernd Schuster | es, de, otras | retirado | #707
+Jürgen Klinsmann | en, it, de, fr | retirado | #709
+Matthias Sammer | it, de | retirado | #711
+Ian Rush | en, it | retirado | #716
+Denis Law | en, it | retirado | #717
+Paul Gascoigne = Gazza | en, it, otras | retirado | #721
+Kevin Keegan | en, de | retirado | #723
+Julio Salinas | es, otras | retirado | #733
+Telmo Zarra | es | retirado | #738
+Ricardo Zamora | es, fr | retirado | #739
+Daniel Passarella | it, otras | retirado | #741
+Enzo Francescoli | it, fr, otras | retirado | #746
+Raymond Kopa | es, fr | retirado | #755
+Predrag Mijatović | es, it, otras | retirado | #761
+Gheorghe Popescu = Gica Popescu | es, en, it, de, otras | retirado | #762
+Enzo Scifo | it, fr, otras | retirado | #767
+Allan Simonsen | es, en, de, otras | retirado | #771
+Marcelo Gallardo = Muñeco Gallardo | fr, otras | retirado | #784
+Claudio López (Piojo) = Piojo López, Claudio López, Piojo | es, it, otras | retirado | #788
+Roberto Ayala = Ratón Ayala | es, it, otras | retirado | #789
+Mauricio Pochettino | es, fr, otras | retirado | #790
+Diego Simeone = Cholo Simeone, Cholo | es, it, otras | retirado | #791
+Fernando Redondo | es, it, otras | retirado | #792
+Germán Burgos = Mono Burgos | es, otras | retirado | #793
+Matías Almeyda | es, it, otras | retirado | #795
+Santiago Solari | es, it, otras | retirado | #796
+Mauro Camoranesi | it, de, otras | retirado | #798
+Gabriel Heinze | es, en, it, fr, otras | retirado | #799
+Lisandro López = Licha López | fr, otras | retirado | #801
+Cristian Ledesma | it, otras | retirado | #805
+Maxi Rodríguez | es, en, otras | retirado | #807
+Iván de la Peña = De la Peña, Peña | es, it, fr | retirado | #809
+Julen Guerrero | es | retirado | #811
+Fran González = Fran | es | retirado | #812
+Juan Carlos Valerón | es | retirado | #813
+Diego Tristán | es | retirado | #814
+Roy Makaay | es, de, otras | retirado | #815
+Sergio González | es | retirado | #817
+Manuel Pablo | es | retirado | #818
+Donato | es | retirado | #820
+Djalminha | es | retirado | #821
+Lionel Scaloni | es, en, it, otras | retirado | #823
+Pedro Munitis | es | retirado | #824
+Aleksandr Mostovoi | es, otras | retirado | #829
+Rubén Castro | es | #833
+Jorge Molina | es | #834
+Dani Güiza | es, otras | retirado | #835
+Enzo Maresca | es, it | retirado | #836
+Christian Poulsen | es, en, it, de, fr, otras | retirado | #841
+Luis García (Liverpool) = Luis García | es, en, otras | retirado | #842
+José Antonio Reyes = Reyes | es, en, otras | retirado | #843
+Antonio Puerta | es | retirado | #844
+Ricardo Oliveira | es, it, otras | #849
+Fábio Aurélio | es, en, otras | retirado | #853
+Pablo Hernández | es, en, otras | retirado | #854
+Roberto Soldado | es, en, otras | retirado | #855
+Diego Alves | es, otras | retirado | #856
+Jonas Gonçalves = Jonas | es, otras | retirado | #857
+Sofiane Feghouli | es, en, fr, otras | retirado | #858
+Walter Pandiani | es | retirado | #861
+Dani Jarque | es | retirado | #863
+Raúl Tamudo | es | retirado | #864
+Luis García Fernández = Luis García | es, otras | retirado | #865
+Carlos Kameni = Idriss Kameni | es, otras | retirado | #866
+Pablo Zabaleta | es, en, otras | retirado | #868
+Sergio García | es | retirado | #869
+Víctor Sánchez | es, otras | retirado | #870
+Fernando Navarro | es, otras | retirado | #871
+Esteban Granero | es, en | retirado | #872
+Rubén de la Red = De la Red | es | retirado | #873
+Ezequiel Garay | es, otras | retirado | #874
+Lassana Diarra | es, en, fr, otras | retirado | #875
+Royston Drenthe | es, en, otras | #877
+Thomas Gravesen | en, es | retirado | #879
+Antonio Cassano | it, es | retirado | #882
+Vincenzo Montella | en, it | retirado | #884
+Cristian Chivu | it, otras | retirado | #887
+Philippe Mexès | it, fr | retirado | #888
+Fabio Quagliarella | it | retirado | #894
+Giuseppe Rossi | es, en, it, otras | retirado | #896
+Sebastian Giovinco | it, otras | #897
+Riccardo Montolivo | it | retirado | #899
+Kevin-Prince Boateng | it, de, es, en | retirado | #902
+Sulley Muntari | it, en | retirado | #903
+Stephan El Shaarawy = El Shaarawy | it, fr, otras | #905
+Mario Balotelli | it, en, fr | #906
+Massimo Ambrosini | it | retirado | #907
+Serginho | it, otras | retirado | #911
+Christian Abbiati | es, it | retirado | #912
+Adrian Mutu | it, en | retirado | #914
+Stevan Jovetić | es, en, it, de, fr, otras | #915
+Borja Valero | es, en, it | retirado | #917
+Goran Pandev | it, otras | retirado | #925
+Lucas Biglia | it, otras | retirado | #930
+Fredy Guarín | it, fr, otras | retirado | #932
+Paolo Di Canio = Di Canio | en, it, otras | retirado | #941
+Gianfranco Zola | en, it | retirado | #942
+Roberto Di Matteo = Di Matteo | en, it, otras | retirado | #943
+Gianluca Vialli | en, it | retirado | #945
+David Ginola | en, fr | retirado | #948
+Salomon Kalou | en, de, fr, otras | retirado | #963
+Raul Meireles | en, otras | retirado | #967
+John Obi Mikel = Obi Mikel | en, otras | retirado | #968
+Victor Moses | en, it, otras | #971
+Leighton Baines | en | retirado | #973
+Phil Jagielka | en | retirado | #974
+Séamus Coleman | en, otras | #975
+Mikel Arteta | es, en, fr, otras | retirado | #978
+Morten Gamst Pedersen = Gamst Pedersen | en, otras | #987
+Tugay Kerimoğlu = Tugay | en, otras | retirado | #988
+Christopher Samba | en, de, fr, otras | retirado | #989
+Adel Taarabt | en, it, fr, otras | #996
+Dimitar Berbatov | en, de, fr, otras | retirado | #1001
+Emmanuel Eboué | en, otras | retirado | #1010
+Gaël Clichy | en, fr, otras | retirado | #1011
+Alex Song | es, en, fr, otras | retirado | #1012
+Nicklas Bendtner | en, it, de, otras | retirado | #1015
+Łukasz Fabiański | en, otras | #1017
+Wojciech Szczęsny | es, en, it, otras | #1018
+Jack Wilshere | en, otras | retirado | #1021
+Aaron Ramsey | en, it, fr, otras | #1022
+Alex Oxlade-Chamberlain = Chamberlain | en, otras | #1023
+Gabriel Paulista | es, en, otras | #1024
+Francis Coquelin | es, en, de, fr | #1025
+Héctor Bellerín | es, en, otras | #1026
+Shkodran Mustafi | es, en, it, de | retirado | #1027
+Sead Kolašinac | en, it, de, fr | #1028
+Mattéo Guendouzi | en, it, de, fr | #1029
+Lucas Torreira | es, en, it, otras | #1030
+Papu Gómez = Alejandro Gómez, Papu | es, it, otras | #1031
+Josip Iličić | it | #1032
+Duván Zapata | it, otras | #1033
+Luis Muriel | es, it, otras | #1034
+Robin Gosens | it, de, otras | #1035
+Hans Hateboer | it, fr, otras | #1036
+Marten de Roon = De Roon | en, it, otras | #1037
+Remo Freuler | en, it, otras | #1038
+Rafael Tolói | it, otras | #1039
+Berat Djimsiti | it, otras | #1040
+Luis Alberto | es, en, it, otras | #1042
+Felipe Anderson | en, it, otras | #1043
+Francesco Acerbi | it | #1044
+Thomas Strakosha | en, it, otras | #1046
+Manuel Lazzari | it | #1047
+Joaquín Correa = Tucu Correa | es, it, fr, otras | #1048
+Piotr Zieliński | it | #1049
+José Callejón | es, it | #1050
+Elseid Hysaj | it | #1053
+Mário Rui | it, otras | #1054
+Alex Meret | it | #1055
+Andrea Belotti | es, it, otras | #1056
+Domenico Berardi | it | #1057
+Davide Zappacosta | en, it | #1059
+Matteo Politano | it | #1060
+Nicolò Zaniolo | en, it, otras | #1061
+Bryan Cristante | it, otras | #1062
+Gianluca Mancini | it | #1063
+Roger Ibañez = Ibañez | it, otras | #1064
+Leonardo Spinazzola | it | #1066
+Rui Patrício | en, it, otras | retirado | #1067
+Jordan Veretout | en, it, fr, otras | #1068
+Henrikh Mkhitaryan | en, it, de, otras | #1069
+Kostas Manolas | it, otras | #1070
+Federico Fazio | es, en, it, otras | #1071
+Kevin Strootman | it, fr, otras | #1072
+Diego Perotti | es, it, otras | retirado | #1073
+Cengiz Ünder | en, it, fr, otras | #1074
+Justin Kluivert | es, en, it, de, fr, otras | #1075
+Suso | es, en, it | #1076
+Giacomo Bonaventura | it, otras | #1077
+Alessio Romagnoli | it | #1078
+Davide Calabria | it, otras | #1079
+Franck Kessié | es, it, otras | #1080
+Ismaël Bennacer | it, fr, otras | #1081
+Samu Castillejo | es, it | #1082
+Krzysztof Piątek | it, de, otras | #1083
+Carlos Bacca | es, it, otras | #1084
+M'Baye Niang | en, it, fr, otras | #1085
+Antonio Candreva | it | #1089
+Matías Vecino | it, otras | #1091
+Roberto Gagliardini | it | #1092
+Milan Škriniar | it, fr, otras | #1094
+Stefan de Vrij = De Vrij | it, otras | #1095
+Samir Handanović | it | retirado | #1096
+Matteo Darmian | en, it | #1097
+Ashley Young | en, it | #1098
+Giovanni Simeone = Cholito Simeone, Gio Simeone | it, otras | #1101
+Nikola Milenković | en, it, otras | #1102
+Sofyan Amrabat | es, en, it, otras | #1104
+Cristiano Biraghi | es, it | #1106
+Arthur Cabral | it, otras | #1108
+Nico González | es, en, it, de, otras | #1109
+Lucas Martínez Quarta = Martínez Quarta | it, otras | #1110
+Giacomo Raspadori | es, it | #1111
+Maxime Lopez | it, fr | #1113
+Jérémie Boga | en, it, fr | #1114
+Roberto Pereyra | en, it | #1116
+Nahuel Molina | es, it, otras | #1117
+Destiny Udogie | en, it | #1118
+Beto | en, it, otras | #1119
+Juan Musso | es, it, otras | #1120
+Giorgio Scalvini | it | #1125
+Marco Carnesecchi | it | #1126
+Matteo Ruggeri | es, it | #1127
+Lewis Ferguson | it, otras | #1128
+Joshua Zirkzee | en, it, de, otras | #1129
+Riccardo Orsolini | it | #1130
+Dan Ndoye | en, it, fr, otras | #1131
+Sam Beukema | it, otras | #1133
+Jhon Lucumí | it, otras | #1134
+Ruslan Malinovskyi | it, fr, otras | #1138
+Junior Messias | it | #1139
+Radu Drăgușin | en, it | #1141
+Guglielmo Vicario | en, it | #1142
+Patrick Dorgu | en, it | #1144
+Michele Di Gregorio = Di Gregorio | it | #1148
+Pablo Marí | es, en, it, otras | #1150
+Daniel Maldini | it | #1151
+Valentín Carboni | it, fr, otras | #1152
+Pau Víctor | es, otras | #1153
+Marc Casadó | es | #1154
+Marc Bernal | es | #1155
+Gerard Martín | es | #1156
+Héctor Fort | es | #1157
+Eric García | es, en | #1158
+Iñigo Martínez | es, otras | #1159
+Pablo Torre | es | #1160
+Ansu Fati | es, en, fr | #1161
+Raúl Asencio | es | #1162
+Dani Ceballos | es, en | #1163
+Lucas Vázquez | es, de | #1164
+Giuliano Simeone | es, otras | #1165
+Javi Galán | es | #1166
+Reinildo Mandava = Reinildo | es, en, fr, otras | #1167
+Clément Lenglet | es, en, fr | #1168
+Axel Witsel | es, de, otras | #1169
+Thomas Lemar | es, fr | #1170
+Dani Vivian | es | #1171
+Aitor Paredes | es | #1172
+Yuri Berchiche = Yuri | es, fr | #1173
+Óscar de Marcos = De Marcos | es | retirado | #1174
+Andoni Gorosabel | es | #1175
+Beñat Prados | es | #1176
+Iñigo Ruiz de Galarreta = Ruiz de Galarreta | es | #1177
+Mikel Jauregizar | es | #1178
+Álex Berenguer | es, it | #1179
+Gorka Guruzeta | es | #1180
+Álvaro Djaló | es, otras | #1181
+Julen Agirrezabala | es | #1182
+Álex Remiro | es | #1183
+Igor Zubeldia | es | #1184
+Jon Pacheco | es | #1185
+Nayef Aguerd | es, en, fr, otras | #1186
+Aihen Muñoz = Aihen | es | #1187
+Javi López | es | #1188
+Jon Aramburu | es, otras | #1189
+Beñat Turrientes | es | #1190
+Luka Sučić | es, otras | #1191
+Sergio Gómez | es, en, de, otras | #1192
+Ander Barrenetxea | es | #1193
+Sheraldo Becker | es, de, otras | #1194
+Orri Óskarsson | es, otras | #1195
+Umar Sadiq = Sadiq Umar | es, it, otras | #1196
+Diego Conde | es | #1197
+Logan Costa | es, fr | #1198
+Eric Bailly | es, en, fr, otras | #1199
+Sergi Cardona | es | #1200
+Kiko Femenía | es, en | #1201
+Juan Foyth | es, en, otras | #1202
+Santi Comesaña | es | #1203
+Pape Gueye | es, fr | #1204
+Denis Suárez | es, en | #1205
+Yeremy Pino | es, en | #1206
+Ilias Akhomach | es | #1207
+Thierno Barry | es, en, otras | #1208
+Nicolas Pépé | es, en, fr, otras | #1209
+Rui Silva | es, otras | #1210
+Adrián San Miguel = Adrián | es, en | #1211
+Diego Llorente | es, en, it | #1212
+Marc Bartra | es, de, otras | #1213
+Natan | es, it, otras | #1214
+Ricardo Rodríguez | es, it, de | #1215
+Youssouf Sabaly | es, fr | #1216
+Johnny Cardoso = Johnny | es, otras | #1217
+Marc Roca | es, en, de | #1218
+Sergi Altimira | es | #1219
+William Carvalho | es, otras | #1220
+Pablo Fornals | es, en | #1221
+Chimy Ávila | es, otras | #1222
+Abde Ezzalzouli = Abde | es | #1223
+Assane Diao | es, it | #1224
+Vitor Roque = Tigrinho | es, otras | #1225
+Cédric Bakambu | es, fr, otras | #1226
+Óscar Mingueza | es | #1227
+Carl Starfelt | es, otras | #1228
+Marcos Alonso | es, en, it | #1229
+Hugo Álvarez | es | #1230
+Fran Beltrán | es | #1231
+Ilaix Moriba = Ilaix | es, de | #1232
+Williot Swedberg | es, otras | #1233
+Jonathan Bamba | es, fr, otras | #1234
+Tasos Douvikas | es, it, otras | #1235
+Giorgi Mamardashvili | es, en, otras | #1236
+Cristhian Mosquera | es, en | #1237
+César Tárrega | es | #1238
+José Gayà = Gayà | es | #1239
+Thierry Correia | es, otras | #1240
+Dimitri Foulquier | es, en, fr | #1241
+Pepelu | es, otras | #1242
+Javi Guerra | es | #1243
+Enzo Barrenechea | es, it, otras | #1244
+André Almeida | es, otras | #1245
+Diego López (Valencia) = Diego López | es | #1246
+Luis Rioja | es | #1247
+Sergi Canós | es, en, otras | #1248
+Hugo Duro | es | #1249
+Rafa Mir | es, en | #1250
+Dodi Lukébakio | es, de, otras | #1251
+Isaac Romero | es | #1252
+Chidera Ejuke | es, de, otras | #1253
+Saúl Ñíguez = Saúl | es, en, otras | #1254
+Lucien Agoumé | es, it, fr | #1256
+Djibril Sow | es, de, otras | #1257
+Nemanja Gudelj | es, otras | #1258
+Loïc Badé | es, de, fr | #1259
+Kike Salas | es | #1260
+Tanguy Nianzou | es, de, fr | #1261
+Adrià Pedrosa | es | #1262
+Valentín Barco = Colo Barco | es, en, fr, otras | #1263
+José Ángel Carmona | es | #1264
+Juanlu Sánchez = Juanlu | es | #1265
+Ørjan Nyland | es, en, de, otras | #1266
+Paulo Gazzaniga | es, en | #1267
+Arnau Martínez | es | #1268
+David López | es, it | #1269
+Ladislav Krejčí | es, en, otras | #1270
+Daley Blind | es, en, de, otras | #1271
+Miguel Gutiérrez | es, it | #1272
+Oriol Romeu | es, en, de | #1273
+Yangel Herrera | es, otras | #1274
+Iván Martín | es | #1275
+Donny van de Beek = Van de Beek | es, en, de, otras | #1276
+Viktor Tsygankov | es, otras | #1277
+Bryan Gil | es, en | #1278
+Yáser Asprilla | es, en, otras | #1279
+Arnaut Danjuma = Danjuma | es, en, otras | #1280
+Abel Ruiz | es, otras | #1281
+Cristhian Stuani | es, en, it, otras | #1282
+Sergio Herrera | es | #1283
+Jesús Areso | es | #1284
+Alejandro Catena | es | #1285
+Flavien Boyomo = Enzo Boyomo | es | #1286
+Lucas Torró | es, de | #1287
+Jon Moncayola | es | #1288
+Aimar Oroz | es | #1289
+Rubén García | es | #1290
+Bryan Zaragoza | es, de | #1291
+Moi Gómez | es | #1292
+Ante Budimir | es | #1293
+Mauro Arambarri | es, fr, otras | #1294
+Luis Milla | es | #1295
+Christantus Uche | es, en | #1296
+Carles Pérez | es, it, otras | #1297
+Borja Mayoral | es, it, de | #1298
+Omar Alderete | es, en, de, otras | #1299
+Djené Dakonam = Djené | es, otras | #1300
+Diego Rico | es, en | #1301
+David Soria | es | #1302
+Kirian Rodríguez = Kirian | es | #1303
+Alberto Moleiro | es | #1304
+Fábio Silva | es, en, de, otras | #1305
+Sandro Ramírez = Sandro | es, en | #1306
+Oliver McBurnie | es, en | #1307
+José Campaña | es, en, de | #1308
+Dário Essugo | es, en, otras | #1309
+Mika Mármol | es | #1310
+Jasper Cillessen | es, otras | #1311
+Sergi Darder | es | #1312
+Dani Rodríguez | es, otras | #1313
+Samú Costa | es, otras | #1314
+Omar Mascarell | es, en, de | #1315
+Manu Morlanes | es | #1316
+Robert Navarro | es, fr | #1317
+Takuma Asano | es, de, otras | #1318
+Vedat Muriqi | es, it, otras | #1319
+Cyle Larin | es, otras | #1320
+Abdón Prats = Abdón | es | #1321
+Antonio Raíllo | es | #1322
+Martin Valjent | es, it, otras | #1323
+Johan Mojica | es, it, otras | #1324
+Pablo Maffeo | es, en, de | #1325
+Javi Puado | es | #1326
+Joan García | es | #1327
+Marash Kumbulla | es, it | #1328
+Leandro Cabrera | es, it, otras | #1329
+Omar El Hilali | es | #1330
+Alex Král | es, de, otras | #1331
+Alejo Véliz | es, en, otras | #1332
+Walid Cheddira | es, it | #1333
+Antonio Sivera | es | #1334
+Nahuel Tenaglia | es, otras | #1335
+Abdel Abqar | es | #1336
+Antonio Blanco | es | #1337
+Ander Guevara | es | #1338
+Jon Guridi | es | #1339
+Carlos Vicente | es | #1340
+Kike García | es, en | #1341
+Toni Martínez | es, otras | #1342
+Asier Villalibre | es | #1343
+Isi Palazón = Isi | es | #1344
+Álvaro García | es | #1345
+Jorge de Frutos = De Frutos | es | #1346
+Adrián Embarba | es | #1347
+Randy Nteka | es | #1348
+Sergio Camello | es | #1349
+Óscar Valentín | es | #1350
+Pathé Ciss | es, otras | #1351
+Unai López | es | #1352
+Florian Lejeune | es, en, fr | #1353
+Andrei Rațiu | es, otras | #1354
+Alfonso Espino = Pacha Espino | es, otras | #1355
+Augusto Batalla | es, otras | #1356
+José Luis Chilavert | es, fr, otras | retirado | #1357
+René Higuita | es, otras | retirado | #1358
+Jorge Campos | otras | retirado | #1359
+Rogério Ceni | otras | retirado | #1362
+Sergio Romero = Chiquito Romero | en, it, fr, otras | #1365
+Franco Armani | otras | #1366
+Walter Benítez | en, fr, otras | #1367
+Fernando Muslera | it, otras | #1368
+Jerzy Dudek | es, en, otras | retirado | #1379
+Danijel Subašić | fr, otras | retirado | #1385
+Roman Weidenfeller | de | retirado | #1390
+Robert Enke | es, de, otras | retirado | #1394
+Bernd Leno | en, de | #1395
+Kevin Trapp | de, fr | #1396
+Oliver Baumann | de | #1397
+Alexander Nübel | de, fr | #1398
+Stéphane Ruffier | fr | retirado | #1401
+Anthony Lopes | fr | #1402
+Alban Lafont | it, fr, otras | #1403
+Lucas Chevalier | fr | #1404
+Brice Samba | en, fr | #1405
+Salvatore Sirigu | es, it, fr, otras | #1409
+Mattia Perin | it | #1410
+Vítor Baía | es, otras | retirado | #1412
+José Sá | en, otras | #1414
+Andrés Palop | es | retirado | #1417
+Diego López (portero) = Diego López | es, it | retirado | #1418
+Miguel Ángel Moyá = Moyá | es | retirado | #1419
+Sergio Asenjo | es | #1420
+Vicente Guaita | es, en | #1421
+Pau López | es, en, it, fr, otras | #1422
+Antonio Adán | es, otras | #1423
+Fernando Pacheco | es, otras | #1424
+Álvaro Valles | es | #1425
+Nabil Fekir | es, fr, otras | #1426
+Wissam Ben Yedder = Ben Yedder, Yedder | es, fr | #1427
+Florian Thauvin | en, it, fr, otras | #1428
+Tanguy Ndombele | en, it, fr, otras | #1429
+Houssem Aouar | it, fr, otras | #1430
+Moussa Sissoko | en, fr | #1431
+Morgan Schneiderlin | en, fr, otras | #1432
+Yohan Cabaye | en, fr, otras | retirado | #1433
+Mathieu Valbuena | fr, otras | #1434
+Bafétimbi Gomis | en, fr, otras | retirado | #1435
+André-Pierre Gignac | fr, otras | #1436
+Loïc Rémy | es, en, fr, otras | #1437
+Kevin Gameiro | es, fr | retirado | #1438
+Jérémy Ménez | it, fr, otras | #1439
+Mamadou Sakho | en, fr, otras | #1440
+Laurent Koscielny | en, fr | retirado | #1441
+Mathieu Debuchy | en, fr | retirado | #1442
+Layvin Kurzawa | en, fr, otras | #1445
+Presnel Kimpembe | fr, otras | #1446
+Nordi Mukiele | en, de, fr | #1447
+Ibrahima Sangaré | en, fr, otras | #1448
+Seko Fofana | it, fr, otras | #1449
+Amine Gouiri | fr | #1450
+Martin Terrier | de, fr | #1451
+Téji Savanier | fr | #1453
+Gaëtan Laborde | fr | #1454
+Max Kruse | de, otras | retirado | #1456
+Lars Bender | de | retirado | #1458
+Sven Bender | de | retirado | #1459
+Kevin Volland | de, fr | #1461
+Julian Draxler | de, fr, otras | #1462
+André Schürrle | en, de, otras | retirado | #1463
+Matthias Ginter | de | #1466
+Niklas Süle | de | #1467
+Thilo Kehrer | en, de, fr | #1468
+Lukas Klostermann | de | #1469
+Benjamin Henrichs | de, fr | #1471
+David Raum | de | #1472
+Maximilian Mittelstädt | de | #1473
+Deniz Undav | en, de, otras | #1475
+Angelo Stiller | de | #1476
+Waldemar Anton | de | #1477
+Robert Andrich | de | #1478
+Pascal Groß | en, de | #1479
+Niclas Füllkrug | en, it, de | #1480
+Vincenzo Grifo | de | #1482
+Ritsu Doan | de, otras | #1484
+Wataru Endo | en, de, otras | #1485
+Takumi Minamino | en, fr, otras | #1486
+Daichi Kamada | en, it, de, otras | #1487
+Ao Tanaka | en, de, otras | #1488
+Ayase Ueda | otras | #1490
+Hwang Hee-chan | en, de, otras | #1491
+Mehdi Taremi | it, otras | #1494
+Sardar Azmoun | it, de, otras | #1495
+Akram Afif | es, otras | #1497
+Salem Al-Dawsari = Al-Dawsari | es, otras | #1498
+Youssef En-Nesyri = En-Nesyri | es, otras | #1499
+Sofiane Boufal | en, fr, otras | #1500
+Azzedine Ounahi | es, fr, otras | #1501
+Hakim Ziyech | en, otras | #1502
+Noussair Mazraoui | en, de, otras | #1503
+Yassine Bounou = Bono | es, otras | #1504
+Romain Saïss | en, fr, otras | #1505
+Ismaïla Sarr | en, fr | #1506
+Iliman Ndiaye | en, fr | #1507
+Pape Matar Sarr | en, fr | #1508
+Sébastien Haller | es, en, de, fr, otras | #1509
+Simon Adingra | en, fr, otras | #1510
+Odilon Kossounou | it, de, otras | #1511
+Edmond Tapsoba | de, otras | #1512
+Bertrand Traoré | es, en, fr, otras | #1513
+Dango Ouattara | en, fr | #1514
+Wilfried Zaha | en, fr, otras | #1515
+Eric Maxim Choupo-Moting = Choupo-Moting | en, de, fr, otras | #1516
+Vincent Aboubakar | fr, otras | #1517
+Karl Toko Ekambi = Toko Ekambi | es, fr, otras | #1518
+Thomas Partey | es, en | #1519
+Tariq Lamptey | en, it | #1520
+Jordan Ayew | en, fr | #1521
+André Ayew | en, fr, otras | #1522
+Samuel Chukwueze | es, en, it | #1523
+Alex Iwobi | en | #1524
+Wilfred Ndidi | en, otras | #1525
+Kelechi Iheanacho | es, en, otras | #1526
+Taiwo Awoniyi | en, de, otras | #1527
+Calvin Bassey | en, otras | #1528
+Ola Aina | en, it | #1529
+Mohamed Elneny | en, otras | #1530
+Trézéguet = Mahmoud Hassan | en, otras | #1531
+Ramy Bensebaini | de, fr, otras | #1533
+Youcef Atal | fr, otras | #1534
+Islam Slimani | en, fr, otras | #1535
+Eliesse Ben Seghir | de, fr | #1538
+Bilal El Khannouss | en, de, otras | #1539
+Ilias Ben Seghir | fr | #1540
+Tajon Buchanan | es, it, otras | #1541
+Stephen Eustáquio | es, otras | #1542
+Giovanni Reyna = Gio Reyna | en, de | #1544
+Yunus Musah | es, it | #1545
+Tyler Adams | en, de, otras | #1546
+Folarin Balogun | en, fr | #1547
+Ricardo Pepi | de, otras | #1548
+Sergiño Dest | es, it, otras | #1549
+Timothy Weah | it, fr, otras | #1550
+Brenden Aaronson | en, de, otras | #1551
+Edson Álvarez | en, otras | #1554
+César Montes | es, otras | #1555
+Luis Chávez | otras | #1557
+Julián Quiñones | otras | #1558
+Alexis Vega | otras | #1559
+Alberth Elis | fr, otras | #1564
+Michail Antonio | en, otras | #1565
+Demarai Gray | en, de, otras | #1566
+Salomón Rondón | es, en, otras | #1568
+Darwin Machís | es, it, otras | #1570
+Piero Hincapié | en, de, otras | #1573
+Pervis Estupiñán | es, en, it, otras | #1574
+Gonzalo Plata | es, otras | #1575
+Kendry Páez | fr, otras | #1576
+Enner Valencia | en, otras | #1577
+Luis Sinisterra | en, otras | #1580
+Jhon Arias | en, otras | #1581
+Richard Ríos | otras | #1582
+Daniel Muñoz | en, otras | #1583
+Jhon Durán | en, otras | #1584
+Rafael Santos Borré = Santos Borré | es, de, otras | #1585
+Dávinson Sánchez | en, otras | #1586
+Yerry Mina | es, en, it, otras | #1587
+Jefferson Lerma | es, en, otras | #1588
+Juan Fernando Quintero = Juanfer Quintero, Quintero | it, fr, otras | #1590
+Miguel Almirón | en, otras | #1593
+Julio Enciso | en, fr, otras | #1594
+Antonio Sanabria | es, it | #1596
+Ben Brereton Díaz = Brereton | es, en | #1599
+Guillermo Maripán | es, it, fr, otras | #1601
+Gabriel Suazo | es, fr, otras | #1603
+Renato Tapia | es, otras | #1605
+Luis Advíncula | es, en, de, otras | #1606
+Gianluca Lapadula | it | #1607
+Pedro Gallese | otras | #1608
+Manuel Ugarte | en, fr, otras | #1611
+Rodrigo Bentancur | en, it, otras | #1612
+Nicolás de la Cruz = De la Cruz | otras | #1613
+Giorgian de Arrascaeta = De Arrascaeta | otras | #1614
+Mathías Olivera | es, it, otras | #1616
+Maximiliano Araújo | otras | #1617
+Facundo Pellistri | es, en, otras | #1618
+Agustín Canobbio | otras | #1620
+Thiago Almada | es, fr, otras | #1621
+Valentín Castellanos = Taty Castellanos | es, en, it, otras | #1622
+Nicolás Tagliafico | fr, otras | #1623
+Marcos Acuña = Huevo Acuña | es, otras | #1624
+Gonzalo Montiel | es, en, otras | #1625
+Germán Pezzella | es, it, otras | #1626
+Nicolás Otamendi | es, en, otras | #1627
+Cristian Medina | otras | #1628
+Miguel Merentiel | otras | #1631
+Lucas Beltrán | es, it, otras | #1632
+Igor Jesus | en, otras | #1635
+Luiz Henrique | es, otras | #1636
+Gerson | it, fr, otras | #1637
+Pedro (Flamengo) = Pedro | it, otras | #1638
+Bento | otras | #1641
+Murillo | en, otras | #1642
+Vanderson | fr, otras | #1643
+Yan Couto | es, de, otras | #1644
+João Gomes | en, otras | #1646
+Andreas Pereira | es, en, it, otras | #1647
+Evanilson | en, otras | #1648
+Rodrigo Muniz | en, otras | #1649
+Igor Thiago | en, otras | #1650
+Gabriel Sara | en, otras | #1651
+Pepê (Porto) = Pepê | otras | #1652
+Galeno = Wenderson Galeno | otras | #1653
