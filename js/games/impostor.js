@@ -5,7 +5,6 @@ import { freshOrder, markUsed } from './recent.js';
 import { normalize } from '../lexicon.js';
 
 const ROLES_MS = 12000; // incluye el reparto de cartas; acaba antes si todos pulsan «Lista»
-const CLUE_MS = 15000;
 const VOTE_MS = 25000;
 const SHOT_MS = 15000;
 const RESULT_MS = 10000;
@@ -36,19 +35,11 @@ export default {
   minPlayers: 3,
   configSchema: [
     { key: 'place', label: 'Jugáis', options: [{ v: 1, label: 'Online', hint: 'Cada uno escribe sus pistas en su móvil.' }, { v: 2, label: 'En persona', hint: 'Las pistas se dicen en voz alta, sin escribir. Cada uno ve su carta en su móvil.' }], default: 1 },
+    { key: 'clock', label: 'Tiempo por pista', only: (c) => c.place === 1, options: [{ v: 15, label: '15 s' }, { v: 30, label: '30 s' }, { v: 60, label: '1 min' }], default: 15 },
     { key: 'mode', label: 'Modo', options: [{ v: 1, label: 'Clásico' }, { v: 2, label: 'Camaleón' }], default: 1 },
     { key: 'rounds', label: 'Partidas', options: [{ v: 1, label: '1' }, { v: 3, label: '3' }, { v: 5, label: '5' }], default: 3 },
     { key: 'impostors', label: 'Impostores', options: [{ v: 1, label: '1' }, { v: 2, label: '2' }], default: 1 },
   ],
-  // El anfitrión elige qué temas pueden salir (config.cats = nombres de los temas activos)
-  topicKey: 'cats',
-  topics(res) {
-    const byName = new Map();
-    for (const { cat, icon, color } of parseWords(res.impostor)) {
-      if (!byName.has(cat)) byName.set(cat, { name: cat, icon, color, adult: /\+18/.test(cat) });
-    }
-    return [...byName.values()];
-  },
   create(ctx) {
     const all = parseWords(ctx.impostor);
     const cats = ctx.config.cats;
@@ -268,7 +259,7 @@ export class ImpostorGame {
     else this.phaseEnd = this.clueEnd(now);
   }
 
-  clueEnd(now) { return this.talk ? Infinity : now + CLUE_MS; }
+  clueEnd(now) { return this.talk ? Infinity : now + (this.ctx.config.clock || 15) * 1000; }
 
   nextRound(now) {
     if (this.round >= this.rounds) { this.isOver = true; this.phase = 'over'; }
