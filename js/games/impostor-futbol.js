@@ -3,6 +3,11 @@ import impostor, { ImpostorGame } from './impostor.js';
 import { normalize } from '../lexicon.js';
 
 const LEVELS = { 1: 'fácil', 2: 'medio', 3: 'experto' };
+// Si un nivel se queda corto al filtrar por liga, se completa con el más parecido
+const NEXT = { 1: [1, 2, 3], 2: [2, 1, 3], 3: [3, 2, 1] };
+const ENOUGH = 15;
+const LEAGUES = { 1: 'es', 2: 'en', 3: 'it', 4: 'de', 5: 'fr', 6: 'otras' };
+const LEGENDS = 4;
 const KINDS = {
   Equipos: { v: 1, cat: 'Equipo de fútbol', icon: 'club' },
   Jugadores: { v: 2, cat: 'Futbolista', icon: 'camiseta' },
@@ -21,7 +26,7 @@ export default {
     'Por turnos, cada uno da una pista de una palabra. El impostor disimula.',
     'Después votáis a quién creéis que es el impostor.',
     'Si lo pilláis, aún puede ganar si adivina el equipo o el jugador. Con el apellido vale.',
-    'Antes de empezar elegís si salen equipos, jugadores o los dos, y el nivel: fácil, medio o experto.',
+    'Podéis empezar sin tocar nada. En «Ajustes» se eligen el nivel, las ligas, solo leyendas, el tiempo y más.',
     'Si estáis juntos, elegid «En persona»: las pistas se dicen en voz alta y el móvil solo enseña tu carta y recoge los votos.',
     'En modo Camaleón el impostor recibe otro equipo u otro jugador… y ni siquiera sabe que es el impostor.',
   ],
@@ -30,23 +35,38 @@ export default {
   available: true,
   minPlayers: impostor.minPlayers,
   configSchema: [
-    { key: 'kind', label: 'Salen', options: [{ v: 1, label: 'Equipos' }, { v: 2, label: 'Jugadores' }, { v: 3, label: 'Ambos' }], default: 3 },
+    { key: 'kind', label: 'Salen', options: [{ v: 3, label: 'Todo' }, { v: 1, label: 'Equipos' }, { v: 2, label: 'Jugadores' }, { v: LEGENDS, label: 'Leyendas', hint: 'Solo jugadores ya retirados.' }], default: 3 },
+    { key: 'leagues', label: 'Ligas', multi: true, all: 'Todas', options: [{ v: 1, label: 'LaLiga' }, { v: 2, label: 'Premier' }, { v: 3, label: 'Serie A' }, { v: 4, label: 'Bundesliga' }, { v: 5, label: 'Ligue 1' }, { v: 6, label: 'Otras' }], hint: 'Marca las que quieras. Salen los equipos de ese país y los jugadores que han pasado por su liga.', default: [] },
     { key: 'level', label: 'Nivel', options: [
       { v: 1, label: 'Fácil', hint: 'Los que conoce todo el mundo.' },
       { v: 2, label: 'Medio', hint: 'Para quien ve fútbol a menudo.' },
       { v: 3, label: 'Experto', hint: 'Los menos conocidos de los conocidos. Solo para muy futboleros.' },
     ], default: 1 },
-    ...['place', 'mode', 'rounds', 'impostors'].map(shared),
+    ...['place', 'clock', 'mode', 'rounds', 'impostors'].map(shared),
   ],
+  mixes: (res, config) => pickPool(parseFootball(res.futbol), config).mixed,
   create(ctx) {
-    const { kind, level } = ctx.config;
     const all = parseFootball(ctx.futbol);
-    const words = all.filter((w) => w.level === LEVELS[level] && (kind === 3 || w.kind === kind));
+    const { words } = pickPool(all, ctx.config);
     return new ImpostorGame(ctx, words, { recent: 'impostor-futbol', skip: true, matches: (guess, secret) => matchesFootball(guess, secret, all) });
   },
 };
 
-/** Lee data/futbol.txt -> [{ kind, level, cat, icon, word, aliases, decoy }] */
+/** Nombres que pueden salir con estos ajustes; mixed = hubo que tirar de otro nivel */
+export function pickPool(all, { kind, level, leagues = [] }) {
+  const ids = leagues.map((v) => LEAGUES[v]);
+  const fits = all.filter((w) => (kind === 3 || (kind === LEGENDS ? w.retired : w.kind === kind)) && (!ids.length || w.leagues.some((l) => ids.includes(l))));
+  const words = [];
+  let mixed = false;
+  for (const lv of NEXT[level]) {
+    if (words.length >= ENOUGH) break;
+    mixed = lv !== level;
+    words.push(...fits.filter((w) => w.level === LEVELS[lv]));
+  }
+  return { words, mixed };
+}
+
+/** Lee data/futbol.txt -> [{ kind, level, cat, icon, word, aliases, leagues, retired, decoy }] */
 export function parseFootball(text) {
   const out = [];
   let kind = null, level = '';
@@ -59,8 +79,9 @@ export function parseFootball(text) {
       continue;
     }
     if (!kind) continue;
-    const [word, rest = ''] = line.split('=').map((s) => s.trim());
-    if (word) out.push({ kind: kind.v, level, cat: kind.cat, icon: kind.icon, word, aliases: rest.split(',').map((s) => s.trim()).filter(Boolean), decoy: null });
+    const [names, leagues = '', retired = ''] = line.split('|').map((s) => s.trim());
+    const [word, rest = ''] = names.split('=').map((s) => s.trim());
+    if (word) out.push({ kind: kind.v, level, cat: kind.cat, icon: kind.icon, word, aliases: rest.split(',').map((s) => s.trim()).filter(Boolean), leagues: leagues.split(',').map((s) => s.trim()).filter(Boolean), retired: retired === 'retirado', decoy: null });
   }
   return out;
 }

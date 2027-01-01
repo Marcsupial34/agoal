@@ -29,6 +29,7 @@ const S = {
   view: null,
   viewKey: null,
   retries: 0,
+  settingsOpen: false, // ajustes de la sala, plegados de entrada
 };
 sessionStorage.setItem('agoal-token', S.token);
 
@@ -89,6 +90,7 @@ function receive(msg) {
 /* ---------- Anfitrión ---------- */
 
 async function createRoom() {
+  if (!screen.querySelector('#name')?.value.trim()) screen.querySelector('#name').value = 'Capitán'; // un clic y dentro
   if (!readName()) return;
   loading('Abriendo sala…');
   try {
@@ -240,7 +242,7 @@ function renderHome(error) {
         </div>
         <div class="avatar-grid" id="avatar-grid" hidden>${AVATARS.map((a) => `<button class="${a === S.avatar ? 'on' : ''}" data-a="${a}" aria-label="Color ${a + 1}">${monogram('?', a)}</button>`).join('')}</div>
         ${invite ? `<button class="btn btn-primary big" id="join-invite">Entrar en la sala</button>` : ''}
-        <button class="btn ${invite ? '' : 'btn-primary'} big" id="create">Crear sala</button>
+        <button class="btn ${invite ? '' : 'btn-primary'} big" id="create">Crear sala rápida</button>
         <p class="join-t">¿Ya tienes el código de una sala?</p>
         <div class="join-row">
           <label class="code-in"><input id="code" maxlength="4" aria-label="Código de sala" autocapitalize="characters" autocomplete="off" spellcheck="false" />${'<span class="hueco" aria-hidden="true"></span>'.repeat(4)}</label>
@@ -251,6 +253,7 @@ function renderHome(error) {
         <div class="pieza">${gameArt(GAME)}<button class="btn" id="howto">Cómo se juega</button></div>
         <div id="install"></div>
       </div>
+      <p class="legal">Agoal es un juego independiente. No está afiliado a ninguna liga, club, federación ni jugador.</p>
     </div>`;
   renderInstall();
   screen.querySelectorAll('.hero h1 button').forEach((b) => b.addEventListener('pointerdown', () => {
@@ -355,11 +358,13 @@ function renderLobby() {
       </div>
       <div>
       <div class="settings card">
-        <div class="settings-head"><b>La partida</b><button class="btn-link" id="howto">¿Cómo se juega?</button></div>
-        ${game.configSchema.map((f) => `
-          <div class="config-row"><span>${esc(f.label)}</span><div class="seg">${f.options.map((o) => `
-            <button class="seg-btn ${r.config[f.key] === o.v ? 'on' : ''}" data-key="${f.key}" data-value="${o.v}" ${host ? '' : 'disabled'}>${esc(o.label)}</button>`).join('')}</div></div>${hintHTML(f, r.config[f.key])}`).join('')}
+        <button class="ajustes" id="ajustes" type="button" aria-expanded="${S.settingsOpen}" aria-controls="ajustes-panel"><span><b>Ajustes</b><small>${esc(summary(game, r.config))}</small></span>${icon('chevron', 'chev')}</button>
+        <div class="ajustes-panel" id="ajustes-panel" ${S.settingsOpen ? '' : 'hidden'}>
+        ${game.configSchema.filter((f) => !f.only || f.only(r.config)).map((f) => fieldHTML(f, r.config[f.key], host)).join('')}
+        ${r.mixed ? '<p class="config-hint">Con estas ligas hay pocos nombres de ese nivel, así que saldrán también de otros.</p>' : ''}
+        </div>
       </div>
+      <button class="btn-link center" id="howto">¿Cómo se juega?</button>
       ${host
         ? `<p class="muted small center host-note">${icon('info')} La sala vive en tu navegador: no cierres esta pestaña mientras jugáis.</p>
            <div class="start-dock"><button class="btn btn-primary big start-btn" id="start">Empezar</button></div>`
@@ -368,6 +373,13 @@ function renderLobby() {
     </div>`;
   screen.querySelector('#share').onclick = shareLink;
   screen.querySelector('#howto').onclick = () => howToSheet(game);
+  const toggle = screen.querySelector('#ajustes');
+  toggle.onclick = () => {
+    S.settingsOpen = !S.settingsOpen;
+    sfx.play('click');
+    toggle.setAttribute('aria-expanded', S.settingsOpen);
+    screen.querySelector('#ajustes-panel').hidden = !S.settingsOpen;
+  };
   if (host) {
     screen.querySelectorAll('.seg-btn').forEach((b) => { b.onclick = () => { sfx.play('click'); send({ t: 'config', key: b.dataset.key, value: Number(b.dataset.value) }); }; });
     screen.querySelector('#start').onclick = () => { sfx.play('go'); send({ t: 'start' }); };
@@ -375,10 +387,26 @@ function renderLobby() {
   if (focused) screen.querySelector(focused)?.focus({ preventScroll: true });
 }
 
-/** Explicación de la opción elegida, si la tiene */
-function hintHTML(field, value) {
-  const hint = field.options.find((o) => o.v === value)?.hint;
-  return hint ? `<p class="config-hint">${esc(hint)}</p>` : '';
+const isOn = (field, value, v) => (field.multi ? value.includes(v) : value === v);
+
+/** Una opción de los ajustes: de elegir una o, si es multi, de marcar varias (ninguna = todas) */
+function fieldHTML(f, value, host) {
+  const opts = f.multi ? [{ v: 0, label: f.all }, ...f.options] : f.options;
+  const on = (o) => (o.v === 0 ? !value.length : isOn(f, value, o.v));
+  const hint = f.hint || f.options.find((o) => o.v === value)?.hint;
+  return `<div class="config-row ${f.multi || opts.length > 3 ? 'ancha' : ''}"><span>${esc(f.label)}</span><div class="${f.multi ? 'chips' : 'seg'}" role="group" aria-label="${esc(f.label)}">${opts.map((o) => `
+    <button class="seg-btn ${on(o) ? 'on' : ''}" data-key="${f.key}" data-value="${o.v}" aria-pressed="${on(o)}" ${host ? '' : 'disabled'}>${esc(o.label)}</button>`).join('')}</div></div>${hint ? `<p class="config-hint">${esc(hint)}</p>` : ''}`;
+}
+
+/** Los ajustes en una línea, para no tener que abrirlos */
+function summary(game, config) {
+  const pick = (key) => {
+    const f = game.configSchema.find((x) => x.key === key);
+    return f.options.filter((o) => isOn(f, config[key], o.v)).map((o) => o.label).join(' y ');
+  };
+  const first = { 1: 'Equipos', 2: 'Jugadores', 3: 'Equipos y jugadores', 4: 'Leyendas' }[config.kind];
+  const n = config.leagues.length;
+  return `${first}, nivel ${pick('level').toLowerCase()}, ${!n ? 'todas las ligas' : n > 2 ? `${n} ligas` : pick('leagues')}, ${pick('place').toLowerCase()}`;
 }
 
 /** Selector para volver a encontrar un botón de la sala tras repintarla */

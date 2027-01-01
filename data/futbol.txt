@@ -2,572 +2,575 @@
 # Cabecera: "## Equipos | nivel" o "## Jugadores | nivel", con nivel fácil, medio o experto.
 # Una por línea. Tras "=" van otras formas de decirlo que también valen en la bala final.
 # En los jugadores no hace falta poner el apellido suelto: ya vale solo.
+# Tras "|" va la liga: es, en, it, de, fr u otras. Un equipo, la de su país; un jugador, todas
+# aquellas por las que ha pasado (así no caduca con cada fichaje).
+# Al final, "| retirado" mete al jugador en Leyendas. Ante la duda, no se pone.
 
 ## Equipos | fácil
-Real Madrid = Madrid
-Barcelona = Barça, FC Barcelona, Fútbol Club Barcelona
-Atlético de Madrid = Atlético, Atleti, Atlético Madrid
-Sevilla = Sevilla FC
-Real Betis = Betis
-Athletic Club = Athletic, Athletic de Bilbao, Bilbao, Athletic Bilbao
-Real Sociedad = La Real, Sociedad
-Valencia = Valencia CF
-Villarreal
-Espanyol = RCD Espanyol, Español
-Celta de Vigo = Celta
-Osasuna
-Getafe
-Rayo Vallecano = Rayo
-Mallorca = Real Mallorca
-Girona
-Deportivo de La Coruña = Deportivo, Dépor, Deportivo Coruña, Coruña
-Manchester United = United, Man United
-Manchester City = City, Man City
-Liverpool
-Chelsea
-Arsenal
-Tottenham = Spurs, Tottenham Hotspur
-Bayern de Múnich = Bayern, Bayern Múnich, Bayern Munich
-Borussia Dortmund = Dortmund
-PSG = París, Paris Saint Germain, París Saint Germain
-Olympique de Marsella = Marsella, Olympique Marsella
-Juventus = Juve
-Milan = AC Milan
-Inter de Milán = Inter, Inter Milán, Inter Milan
-Nápoles = Napoli
-Roma = AS Roma
-Ajax = Ajax de Ámsterdam
-Benfica
-Oporto = Porto, FC Porto
-Sporting de Portugal = Sporting de Lisboa, Sporting Lisboa, Sporting
-Boca Juniors = Boca
-River Plate = River
-Inter Miami = Inter de Miami, Miami
-Al-Nassr = Nassr
+Real Madrid = Madrid | es
+Barcelona = Barça, FC Barcelona, Fútbol Club Barcelona | es
+Atlético de Madrid = Atlético, Atleti, Atlético Madrid | es
+Sevilla = Sevilla FC | es
+Real Betis = Betis | es
+Athletic Club = Athletic, Athletic de Bilbao, Bilbao, Athletic Bilbao | es
+Real Sociedad = La Real, Sociedad | es
+Valencia = Valencia CF | es
+Villarreal | es
+Espanyol = RCD Espanyol, Español | es
+Celta de Vigo = Celta | es
+Osasuna | es
+Getafe | es
+Rayo Vallecano = Rayo | es
+Mallorca = Real Mallorca | es
+Girona | es
+Deportivo de La Coruña = Deportivo, Dépor, Deportivo Coruña, Coruña | es
+Manchester United = United, Man United | en
+Manchester City = City, Man City | en
+Liverpool | en
+Chelsea | en
+Arsenal | en
+Tottenham = Spurs, Tottenham Hotspur | en
+Bayern de Múnich = Bayern, Bayern Múnich, Bayern Munich | de
+Borussia Dortmund = Dortmund | de
+PSG = París, Paris Saint Germain, París Saint Germain | fr
+Olympique de Marsella = Marsella, Olympique Marsella | fr
+Juventus = Juve | it
+Milan = AC Milan | it
+Inter de Milán = Inter, Inter Milán, Inter Milan | it
+Nápoles = Napoli | it
+Roma = AS Roma | it
+Ajax = Ajax de Ámsterdam | otras
+Benfica | otras
+Oporto = Porto, FC Porto | otras
+Sporting de Portugal = Sporting de Lisboa, Sporting Lisboa, Sporting | otras
+Boca Juniors = Boca | otras
+River Plate = River | otras
+Inter Miami = Inter de Miami, Miami | otras
+Al-Nassr = Nassr | otras
 
 ## Equipos | medio
-Zaragoza = Real Zaragoza
-Valladolid = Real Valladolid
-Málaga
-Granada
-Cádiz
-Levante
-Elche
-Alavés = Deportivo Alavés
-Las Palmas = UD Las Palmas
-Sporting de Gijón = Sporting, Sporting Gijón
-Real Oviedo = Oviedo
-Racing de Santander = Racing, Racing Santander
-Almería
-Leganés
-Eibar
-Newcastle = Newcastle United
-Aston Villa = Villa
-Everton
-West Ham = West Ham United
-Leicester = Leicester City
-Leeds United = Leeds
-Nottingham Forest = Nottingham, Forest
-Wolverhampton = Wolves
-Crystal Palace = Palace
-Brighton
-Bayer Leverkusen = Leverkusen
-RB Leipzig = Leipzig
-Schalke 04 = Schalke
-Wolfsburgo = Wolfsburg
-Borussia Mönchengladbach = Mönchengladbach, Gladbach
-Eintracht de Fráncfort = Eintracht, Fráncfort, Frankfurt, Eintracht Frankfurt
-Werder Bremen = Werder
-Hamburgo = Hamburg
-Lazio
-Atalanta
-Fiorentina
-Torino
-Parma
-Bolonia = Bologna
-Olympique de Lyon = Lyon, Olympique Lyon
-Mónaco = AS Mónaco
-Lille
-PSV Eindhoven = PSV
-Feyenoord
-Sporting de Braga = Braga
-Celtic = Celtic de Glasgow
-Rangers = Glasgow Rangers
-Galatasaray
-Fenerbahçe
-Besiktas
-Olympiacos = Olympiakos
-Shakhtar Donetsk = Shakhtar
-Zenit = Zenit de San Petersburgo
-Estrella Roja = Estrella Roja de Belgrado
-Flamengo
-Palmeiras
-Santos
-Al-Hilal = Hilal
-Al-Ittihad = Ittihad
-Los Angeles Galaxy = LA Galaxy, Galaxy
+Zaragoza = Real Zaragoza | es
+Valladolid = Real Valladolid | es
+Málaga | es
+Granada | es
+Cádiz | es
+Levante | es
+Elche | es
+Alavés = Deportivo Alavés | es
+Las Palmas = UD Las Palmas | es
+Sporting de Gijón = Sporting, Sporting Gijón | es
+Real Oviedo = Oviedo | es
+Racing de Santander = Racing, Racing Santander | es
+Almería | es
+Leganés | es
+Eibar | es
+Newcastle = Newcastle United | en
+Aston Villa = Villa | en
+Everton | en
+West Ham = West Ham United | en
+Leicester = Leicester City | en
+Leeds United = Leeds | en
+Nottingham Forest = Nottingham, Forest | en
+Wolverhampton = Wolves | en
+Crystal Palace = Palace | en
+Brighton | en
+Bayer Leverkusen = Leverkusen | de
+RB Leipzig = Leipzig | de
+Schalke 04 = Schalke | de
+Wolfsburgo = Wolfsburg | de
+Borussia Mönchengladbach = Mönchengladbach, Gladbach | de
+Eintracht de Fráncfort = Eintracht, Fráncfort, Frankfurt, Eintracht Frankfurt | de
+Werder Bremen = Werder | de
+Hamburgo = Hamburg | de
+Lazio | it
+Atalanta | it
+Fiorentina | it
+Torino | it
+Parma | it
+Bolonia = Bologna | it
+Olympique de Lyon = Lyon, Olympique Lyon | fr
+Mónaco = AS Mónaco | fr
+Lille | fr
+PSV Eindhoven = PSV | otras
+Feyenoord | otras
+Sporting de Braga = Braga | otras
+Celtic = Celtic de Glasgow | otras
+Rangers = Glasgow Rangers | otras
+Galatasaray | otras
+Fenerbahçe | otras
+Besiktas | otras
+Olympiacos = Olympiakos | otras
+Shakhtar Donetsk = Shakhtar | otras
+Zenit = Zenit de San Petersburgo | otras
+Estrella Roja = Estrella Roja de Belgrado | otras
+Flamengo | otras
+Palmeiras | otras
+Santos | otras
+Al-Hilal = Hilal | otras
+Al-Ittihad = Ittihad | otras
+Los Angeles Galaxy = LA Galaxy, Galaxy | otras
 
 ## Equipos | experto
-Numancia
-Xerez
-Recreativo de Huelva = Recre, Recreativo, Huelva
-Gimnàstic de Tarragona = Nàstic, Nàstic de Tarragona, Tarragona
-Albacete
-Tenerife
-Mirandés
-Eldense
-Alcorcón
-Ponferradina
-Cultural Leonesa = Cultural
-Extremadura
-Compostela
-Mérida
-Salamanca
-Real Unión de Irún = Real Unión
-Burnley
-Sunderland
-Blackburn Rovers = Blackburn
-Bolton Wanderers = Bolton
-Portsmouth
-Derby County = Derby
-Millwall
-Wrexham
-Union Berlin = Unión Berlín
-Friburgo = Freiburg
-Hoffenheim
-Mainz 05 = Mainz, Maguncia
-Kaiserslautern
-St. Pauli = San Pauli, Sankt Pauli
-Heidenheim
-Sassuolo
-Udinese
-Sampdoria
-Genoa
-Cagliari
-Hellas Verona = Verona, Hellas
-Chievo Verona = Chievo
-Lecce
-Como
-Saint-Étienne
-Auxerre
-Lens
-Nantes
-Montpellier
-Brest
-AZ Alkmaar = AZ, Alkmaar
-Twente
-Boavista
-Vitória de Guimarães = Guimarães, Vitória Guimarães
-Brujas = Brugge, Club Brujas
-Anderlecht
-Genk
-Union Saint-Gilloise = Saint Gilloise
-Young Boys
-Basilea = Basel
-Red Bull Salzburgo = Salzburgo, Salzburg
-Rapid de Viena = Rapid Viena
-Copenhague
-Midtjylland
-Malmö
-Rosenborg
-Bodø Glimt = Bodo Glimt, Bodo
-Partizan de Belgrado = Partizan
-Dinamo de Zagreb = Dinamo Zagreb, Zagreb
-Slavia de Praga = Slavia, Slavia Praga
-Sparta de Praga = Sparta, Sparta Praga
-Legia de Varsovia = Legia, Legia Varsovia
-Ferencvaros
-Steaua de Bucarest = Steaua, Steaua Bucarest
-Ludogorets
-Sheriff Tiraspol = Sheriff
-Qarabag
-Maccabi Tel Aviv = Maccabi
-APOEL de Nicosia = APOEL
-Panathinaikos
-Trabzonspor
-Spartak de Moscú = Spartak, Spartak Moscú
-Dinamo de Kiev = Dinamo Kiev
-Rosario Central = Rosario
-San Lorenzo
-Vélez Sarsfield = Vélez
-Peñarol
-Colo-Colo
-Atlético Nacional = Nacional
-Independiente del Valle
+Numancia | es
+Xerez | es
+Recreativo de Huelva = Recre, Recreativo, Huelva | es
+Gimnàstic de Tarragona = Nàstic, Nàstic de Tarragona, Tarragona | es
+Albacete | es
+Tenerife | es
+Mirandés | es
+Eldense | es
+Alcorcón | es
+Ponferradina | es
+Cultural Leonesa = Cultural | es
+Extremadura | es
+Compostela | es
+Mérida | es
+Salamanca | es
+Real Unión de Irún = Real Unión | es
+Burnley | en
+Sunderland | en
+Blackburn Rovers = Blackburn | en
+Bolton Wanderers = Bolton | en
+Portsmouth | en
+Derby County = Derby | en
+Millwall | en
+Wrexham | en
+Union Berlin = Unión Berlín | de
+Friburgo = Freiburg | de
+Hoffenheim | de
+Mainz 05 = Mainz, Maguncia | de
+Kaiserslautern | de
+St. Pauli = San Pauli, Sankt Pauli | de
+Heidenheim | de
+Sassuolo | it
+Udinese | it
+Sampdoria | it
+Genoa | it
+Cagliari | it
+Hellas Verona = Verona, Hellas | it
+Chievo Verona = Chievo | it
+Lecce | it
+Como | it
+Saint-Étienne | fr
+Auxerre | fr
+Lens | fr
+Nantes | fr
+Montpellier | fr
+Brest | fr
+AZ Alkmaar = AZ, Alkmaar | otras
+Twente | otras
+Boavista | otras
+Vitória de Guimarães = Guimarães, Vitória Guimarães | otras
+Brujas = Brugge, Club Brujas | otras
+Anderlecht | otras
+Genk | otras
+Union Saint-Gilloise = Saint Gilloise | otras
+Young Boys | otras
+Basilea = Basel | otras
+Red Bull Salzburgo = Salzburgo, Salzburg | otras
+Rapid de Viena = Rapid Viena | otras
+Copenhague | otras
+Midtjylland | otras
+Malmö | otras
+Rosenborg | otras
+Bodø Glimt = Bodo Glimt, Bodo | otras
+Partizan de Belgrado = Partizan | otras
+Dinamo de Zagreb = Dinamo Zagreb, Zagreb | otras
+Slavia de Praga = Slavia, Slavia Praga | otras
+Sparta de Praga = Sparta, Sparta Praga | otras
+Legia de Varsovia = Legia, Legia Varsovia | otras
+Ferencvaros | otras
+Steaua de Bucarest = Steaua, Steaua Bucarest | otras
+Ludogorets | otras
+Sheriff Tiraspol = Sheriff | otras
+Qarabag | otras
+Maccabi Tel Aviv = Maccabi | otras
+APOEL de Nicosia = APOEL | otras
+Panathinaikos | otras
+Trabzonspor | otras
+Spartak de Moscú = Spartak, Spartak Moscú | otras
+Dinamo de Kiev = Dinamo Kiev | otras
+Rosario Central = Rosario | otras
+San Lorenzo | otras
+Vélez Sarsfield = Vélez | otras
+Peñarol | otras
+Colo-Colo | otras
+Atlético Nacional = Nacional | otras
+Independiente del Valle | otras
 
 ## Jugadores | fácil
-Leo Messi = Lionel Messi
-Cristiano Ronaldo = Cristiano, CR7
-Neymar = Neymar Jr
-Kylian Mbappé
-Erling Haaland
-Lamine Yamal = Lamine
-Vinícius Júnior = Vinícius, Vini, Vini Jr, Vinícius Jr
-Jude Bellingham
-Pedri = Pedri González
-Gavi
-Rodri = Rodrigo Hernández, Rodri Hernández
-Nico Williams
-Raphinha
-Robert Lewandowski
-Antoine Griezmann
-Luka Modrić
-Toni Kroos
-Karim Benzema
-Sergio Ramos
-Gerard Piqué
-Andrés Iniesta
-Xavi Hernández = Xavi
-Carles Puyol
-Iker Casillas
-Raúl González = Raúl
-Fernando Torres = El Niño Torres
-David Villa
-Gareth Bale
-Thibaut Courtois
-Marc-André ter Stegen
-Luis Suárez
-Zinedine Zidane
-Ronaldinho
-Ronaldo Nazário = Ronaldo
-David Beckham
-Diego Maradona
-Pelé
-Johan Cruyff
-Roberto Carlos
-Kaká
-Luís Figo
-Zlatan Ibrahimović = Zlatan, Ibra
-Thierry Henry
-Samuel Eto'o
-Mohamed Salah
-Sadio Mané
-Harry Kane
-Kevin De Bruyne = Bruyne
-Marcelo
-Dani Alves
-Jordi Alba
-Sergio Busquets
-Dani Carvajal
-Fede Valverde = Federico Valverde
-Julián Álvarez
-Álvaro Morata
-Dani Olmo
-Ousmane Dembélé
-Achraf Hakimi = Achraf
-Virgil van Dijk = Dijk
-Manuel Neuer
-Gianluigi Buffon = Gigi Buffon
-Paul Pogba
-Wayne Rooney
-Ángel Di María
-James Rodríguez = James
-Isco
-Marco Asensio
-Unai Simón
-Dibu Martínez = Emiliano Martínez, Dibu
+Leo Messi = Lionel Messi | es, fr, otras
+Cristiano Ronaldo = Cristiano, CR7 | es, en, it, otras
+Neymar = Neymar Jr | es, fr, otras
+Kylian Mbappé | fr, es
+Erling Haaland | en, de, otras
+Lamine Yamal = Lamine | es
+Vinícius Júnior = Vinícius, Vini, Vini Jr, Vinícius Jr | es
+Jude Bellingham | de, es
+Pedri = Pedri González | es
+Gavi | es
+Rodri = Rodrigo Hernández, Rodri Hernández | es, en
+Nico Williams | es
+Raphinha | es, en, fr
+Robert Lewandowski | de, es
+Antoine Griezmann | es
+Luka Modrić | es, en, it
+Toni Kroos | de, es | retirado
+Karim Benzema | es, fr, otras
+Sergio Ramos | es, fr, otras
+Gerard Piqué | es, en | retirado
+Andrés Iniesta | es, otras | retirado
+Xavi Hernández = Xavi | es, otras | retirado
+Carles Puyol | es | retirado
+Iker Casillas | es, otras | retirado
+Raúl González = Raúl | es, de | retirado
+Fernando Torres = El Niño Torres | es, en, it | retirado
+David Villa | es, otras | retirado
+Gareth Bale | en, es | retirado
+Thibaut Courtois | es, en
+Marc-André ter Stegen | de, es
+Luis Suárez | es, en, otras
+Zinedine Zidane | es, it, fr | retirado
+Ronaldinho | es, it, fr, otras | retirado
+Ronaldo Nazário = Ronaldo | es, it, otras | retirado
+David Beckham | en, es, it, fr, otras | retirado
+Diego Maradona | es, it, otras | retirado
+Pelé | otras | retirado
+Johan Cruyff | es, otras | retirado
+Roberto Carlos | es, it, otras | retirado
+Kaká | it, es | retirado
+Luís Figo | es, it, otras | retirado
+Zlatan Ibrahimović = Zlatan, Ibra | it, fr, es, en, otras | retirado
+Thierry Henry | en, es, fr, it, otras | retirado
+Samuel Eto'o | es, it, en | retirado
+Mohamed Salah | en, it
+Sadio Mané | en, de, otras
+Harry Kane | en, de
+Kevin De Bruyne = Bruyne | en, de, it
+Marcelo | es, otras | retirado
+Dani Alves | es, it, fr | retirado
+Jordi Alba | es, otras | retirado
+Sergio Busquets | es, otras | retirado
+Dani Carvajal | es, de
+Fede Valverde = Federico Valverde | es
+Julián Álvarez | en, es, otras
+Álvaro Morata | es, en, it
+Dani Olmo | es, de, otras
+Ousmane Dembélé | fr, de, es
+Achraf Hakimi = Achraf | fr, it, de, es
+Virgil van Dijk = Dijk | en, otras
+Manuel Neuer | de
+Gianluigi Buffon = Gigi Buffon | it, fr | retirado
+Paul Pogba | en, it, fr
+Wayne Rooney | en, otras | retirado
+Ángel Di María | es, fr, en, it, otras
+James Rodríguez = James | es, de, en, fr, otras
+Isco | es
+Marco Asensio | es, fr, en
+Unai Simón | es
+Dibu Martínez = Emiliano Martínez, Dibu | en, es
 
 ## Jugadores | medio
-Cole Palmer
-Bukayo Saka
-Phil Foden
-Declan Rice
-Martin Ødegaard = Odegaard, Martin Odegaard
-Florian Wirtz
-Jamal Musiala
-Michael Olise
-Désiré Doué
-Vitinha
-João Neves
-Khvicha Kvaratskhelia = Kvara
-Nuno Mendes
-Bruno Fernandes
-Bernardo Silva
-Rúben Dias
-João Félix
-Rafael Leão = Rafa Leão
-Lautaro Martínez = Lautaro
-Nicolò Barella
-Federico Chiesa
-Gianluigi Donnarumma
-Victor Osimhen
-Alexander Isak
-Viktor Gyökeres
-Son Heung-min = Son, Heung-min Son
-N'Golo Kanté
-Casemiro
-Rodrygo
-Endrick
-Éder Militão
-Antonio Rüdiger
-David Alaba
-Aurélien Tchouaméni
-Eduardo Camavinga
-Arda Güler
-Dean Huijsen
-Trent Alexander-Arnold = Trent, Alexander Arnold, Arnold
-Pau Cubarsí
-Ronald Araújo
-Jules Koundé
-Alejandro Balde
-Ferran Torres
-Fermín López = Fermín
-Frenkie de Jong = De Jong, Frenkie
-Ansu Fati
-Mikel Oyarzabal
-Mikel Merino
-Martín Zubimendi
-Fabián Ruiz = Fabián
-Marc Cucurella
-Aymeric Laporte
-Iñaki Williams
-Iago Aspas
-Koke
-Saúl Ñíguez = Saúl
-Jan Oblak
-José María Giménez = Josema Giménez
-Diego Godín
-Diego Costa
-Joaquín
-Jesús Navas
-David Silva
-Cesc Fàbregas = Cesc
-Xabi Alonso
-Pedro Rodríguez = Pedro
-Juan Mata
-Fernando Llorente
-Santi Cazorla
-Fernando Hierro
-Pep Guardiola
-Luis Enrique
-Michael Laudrup
-Hristo Stoichkov
-Rivaldo
-Romário
-Cafú
-Paolo Maldini
-Francesco Totti
-Alessandro Del Piero
-Andrea Pirlo
-Fabio Cannavaro
-Roberto Baggio
-Franz Beckenbauer
-Gerd Müller = Torpedo Müller
-Thomas Müller
-Bastian Schweinsteiger
-Philipp Lahm
-Miroslav Klose
-Mesut Özil
-Marco Reus
-Arjen Robben
-Franck Ribéry
-Wesley Sneijder
-Robin van Persie = Persie
-Ruud van Nistelrooy = Nistelrooy
-Marco van Basten = Basten
-Dennis Bergkamp
-Clarence Seedorf
-Patrick Kluivert
-Didier Drogba
-Frank Lampard
-Steven Gerrard
-John Terry
-Rio Ferdinand
-Paul Scholes
-Ryan Giggs
-Michael Owen
-Alan Shearer
-Eric Cantona
-Claude Makélélé
-Patrick Vieira
-Petr Čech
-Edwin van der Sar = Sar
-Keylor Navas
-Oliver Kahn
-Lev Yashin
-Alfredo Di Stéfano
-Ferenc Puskás
-Eusébio
-George Best
-Michel Platini
-Mario Kempes
-Gabriel Batistuta
-Javier Zanetti
-Juan Román Riquelme
-Carlos Tévez
-Kun Agüero = Sergio Agüero
-Gonzalo Higuaín
-Edinson Cavani
-Diego Forlán
-Radamel Falcao
-Alexis Sánchez
-Arturo Vidal
-Ivan Rakitić
-Romelu Lukaku
-Eden Hazard
-Olivier Giroud
-Hugo Sánchez
-Mario Balotelli
-Pepe
-Riyad Mahrez
-Pierre-Emerick Aubameyang
+Cole Palmer | en
+Bukayo Saka | en
+Phil Foden | en
+Declan Rice | en
+Martin Ødegaard = Odegaard, Martin Odegaard | en, es
+Florian Wirtz | de, en
+Jamal Musiala | de
+Michael Olise | de, en
+Désiré Doué | fr
+Vitinha | fr, otras
+João Neves | fr, otras
+Khvicha Kvaratskhelia = Kvara | it, fr
+Nuno Mendes | fr, otras
+Bruno Fernandes | en, it, otras
+Bernardo Silva | en, fr, otras
+Rúben Dias | en, otras
+João Félix | es, en, otras, it
+Rafael Leão = Rafa Leão | it, fr
+Lautaro Martínez = Lautaro | it, otras
+Nicolò Barella | it
+Federico Chiesa | it, en
+Gianluigi Donnarumma | it, fr, en
+Victor Osimhen | it, fr, otras
+Alexander Isak | en, es
+Viktor Gyökeres | en, otras
+Son Heung-min = Son, Heung-min Son | en, de, otras
+N'Golo Kanté | en, fr, otras
+Casemiro | es, en
+Rodrygo | es
+Endrick | es, fr
+Éder Militão | es, otras
+Antonio Rüdiger | es, en, it, de
+David Alaba | es, de
+Aurélien Tchouaméni | es, fr
+Eduardo Camavinga | es, fr
+Arda Güler | es, otras
+Dean Huijsen | es, en, it
+Trent Alexander-Arnold = Trent, Alexander Arnold, Arnold | en, es
+Pau Cubarsí | es
+Ronald Araújo | es
+Jules Koundé | es, fr
+Alejandro Balde | es
+Ferran Torres | es, en
+Fermín López = Fermín | es
+Frenkie de Jong = De Jong, Frenkie | es, otras
+Ansu Fati | es, en, fr
+Mikel Oyarzabal | es
+Mikel Merino | es, en, de
+Martín Zubimendi | es, en
+Fabián Ruiz = Fabián | es, it, fr
+Marc Cucurella | es, en
+Aymeric Laporte | es, en, otras
+Iñaki Williams | es
+Iago Aspas | es, en
+Koke | es
+Saúl Ñíguez = Saúl | es, en, otras
+Jan Oblak | es, otras
+José María Giménez = Josema Giménez | es
+Diego Godín | es, it | retirado
+Diego Costa | es, en
+Joaquín | es, it | retirado
+Jesús Navas | es, en | retirado
+David Silva | es, en | retirado
+Cesc Fàbregas = Cesc | es, en, fr | retirado
+Xabi Alonso | es, en, de | retirado
+Pedro Rodríguez = Pedro | es, en, it
+Juan Mata | es, en, otras
+Fernando Llorente | es, it, en | retirado
+Santi Cazorla | es, en
+Fernando Hierro | es, en | retirado
+Pep Guardiola | es, it | retirado
+Luis Enrique | es | retirado
+Michael Laudrup | es, it, otras | retirado
+Hristo Stoichkov | es, it, otras | retirado
+Rivaldo | es, it | retirado
+Romário | es, otras | retirado
+Cafú | it, otras | retirado
+Paolo Maldini | it | retirado
+Francesco Totti | it | retirado
+Alessandro Del Piero | it | retirado
+Andrea Pirlo | it, otras | retirado
+Fabio Cannavaro | it, es | retirado
+Roberto Baggio | it | retirado
+Franz Beckenbauer | de, otras | retirado
+Gerd Müller = Torpedo Müller | de | retirado
+Thomas Müller | de, otras
+Bastian Schweinsteiger | de, en | retirado
+Philipp Lahm | de | retirado
+Miroslav Klose | de, it | retirado
+Mesut Özil | de, es, en, otras | retirado
+Marco Reus | de, otras
+Arjen Robben | de, es, en, otras | retirado
+Franck Ribéry | de, fr, it | retirado
+Wesley Sneijder | es, it, otras | retirado
+Robin van Persie = Persie | en, otras | retirado
+Ruud van Nistelrooy = Nistelrooy | en, es, de, otras | retirado
+Marco van Basten = Basten | it, otras | retirado
+Dennis Bergkamp | en, it, otras | retirado
+Clarence Seedorf | it, es, otras | retirado
+Patrick Kluivert | es, it, otras | retirado
+Didier Drogba | en, fr, otras | retirado
+Frank Lampard | en | retirado
+Steven Gerrard | en, otras | retirado
+John Terry | en | retirado
+Rio Ferdinand | en | retirado
+Paul Scholes | en | retirado
+Ryan Giggs | en | retirado
+Michael Owen | en, es | retirado
+Alan Shearer | en | retirado
+Eric Cantona | en, fr | retirado
+Claude Makélélé | es, en, fr | retirado
+Patrick Vieira | en, it | retirado
+Petr Čech | en, fr | retirado
+Edwin van der Sar = Sar | en, it, otras | retirado
+Keylor Navas | es, fr, en, otras
+Oliver Kahn | de | retirado
+Lev Yashin | otras | retirado
+Alfredo Di Stéfano | es, otras | retirado
+Ferenc Puskás | es, otras | retirado
+Eusébio | otras | retirado
+George Best | en, otras | retirado
+Michel Platini | it, fr | retirado
+Mario Kempes | es, otras | retirado
+Gabriel Batistuta | it, otras | retirado
+Javier Zanetti | it, otras | retirado
+Juan Román Riquelme | es, otras | retirado
+Carlos Tévez | en, it, otras | retirado
+Kun Agüero = Sergio Agüero | en, es | retirado
+Gonzalo Higuaín | es, it, en, otras | retirado
+Edinson Cavani | fr, it, en, otras
+Diego Forlán | es, en, it | retirado
+Radamel Falcao | es, fr, en, otras
+Alexis Sánchez | en, es, it, fr
+Arturo Vidal | es, it, de, otras
+Ivan Rakitić | es, de | retirado
+Romelu Lukaku | en, it
+Eden Hazard | en, es, fr | retirado
+Olivier Giroud | en, it, fr, otras
+Hugo Sánchez | es, otras | retirado
+Mario Balotelli | it, en, fr
+Pepe | es, otras | retirado
+Riyad Mahrez | en, otras
+Pierre-Emerick Aubameyang | de, en, es, fr, otras
 
 ## Jugadores | experto
-Walter Pandiani
-Diego Tristán
-Juan Carlos Valerón
-Djalminha
-Mauro Silva
-Donato
-Roy Makaay
-Albert Luque
-Joan Capdevila
-Darko Kovačević
-Nihat Kahveci = Nihat
-Valery Karpin
-Gaizka Mendieta
-Claudio López = Piojo López
-John Carew
-Rubén Baraja
-David Albelda
-Pablo Aimar
-Vicente Rodríguez = Vicente
-Miguel Ángel Angulo
-Santiago Cañizares
-Fernando Morientes
-Guti
-Iván Helguera
-Francisco Pavón
-Thomas Gravesen
-Julien Faubert
-Royston Drenthe
-Antonio Cassano
-Javier Saviola
-Fabio Rochemback
-Gerard López
-Oleguer Presas = Oleguer
-Giovanni van Bronckhorst = Bronckhorst, Gio
-Ludovic Giuly
-Juliano Belletti
-Eiður Guðjohnsen = Gudjohnsen, Eidur Gudjohnsen
-Bojan Krkić = Bojan
-Alexander Hleb
-Dmytro Chygrynskiy = Chigrinski, Dmytro Chigrinski
-Martin Braithwaite
-Kevin-Prince Boateng
-Thomas Vermaelen
-Frédéric Kanouté
-Luís Fabiano
-Enzo Maresca
-Ivica Dragutinović
-Andrés Palop
-Diego Capel
-Renato Dirnei = Renato
-Denílson
-Ricardo Oliveira
-Rubén Castro
-Alfonso Pérez = Alfonso
-Finidi George = Finidi
-Marcos Senna
-Santi Ezquerro
-Joseba Etxeberria
-Julen Guerrero
-Ismael Urzaiz
-Aritz Aduriz
-Fran Yeste
-Dani Güiza
-Ariel Ibagaza
-Savo Milošević
-Patxi Puñal
-Raúl García
-Kiki Musampa
-Demis Nikolaidis
-Kiko Narváez = Kiko
-Milinko Pantić
-José Luis Caminero
-Juan Eduardo Esnáider
-Gus Poyet = Gustavo Poyet
-Aleksandr Mostovoi
-Haim Revivo
-Catanha
-Pedro Munitis
-Iván de la Peña = De la Peña, Peña
-Raúl Tamudo
-Moisés Hurtado
-Sergio García
-Joan Verdú
-Coro
-Dani Osvaldo
-Walter Samuel
-Jon Dahl Tomasson
-Tomas Brolin
-Faustino Asprilla = Tino Asprilla
-Jay-Jay Okocha
-Nwankwo Kanu
-Taribo West
-El Hadji Diouf
-Papa Bouba Diop
-Emmanuel Adebayor
-Asamoah Gyan
-Stephen Appiah
-Sulley Muntari
-Tomáš Rosický
-Vladimír Šmicer
-Milan Baroš
-Jan Koller
-Karel Poborský
-Marek Jankulovski
-Tim Cahill
-Harry Kewell
-Mark Viduka
-Park Ji-sung = Ji-sung Park
-Hidetoshi Nakata
-Shunsuke Nakamura
-Ali Daei
-Claudio Pizarro
-Jefferson Farfán
-Nolberto Solano
-Iván Zamorano
-Marcelo Salas
-Iván Córdoba
-Mario Yepes
-Álvaro Recoba = Chino Recoba
-Darío Silva
-Christian Vieri
-Marco Materazzi
-Antonio Di Natale
-Fabio Quagliarella
-Luca Toni
-Sebastian Giovinco
-Simone Zaza
-Graziano Pellè
-Adrian Mutu
-Goran Pandev
-Kevin Kurányi
-Carsten Jancker
-Bernd Schneider
-Mario Gómez
-Lukas Podolski
-Ricardo Quaresma
-Hélder Postiga
-Maniche
-Hugo Viana
-Abel Xavier
-Peter Crouch
-Emile Heskey
-Rory Delap
-Adebayo Akinfenwa
-Michu
-Dimitri Payet
-André-Pierre Gignac
-Wissam Ben Yedder = Ben Yedder, Yedder
-Josip Iličić
-Marek Hamšík
-Borja Iglesias
-Enes Ünal
-Lucas Pérez
-Sergi Darder
-Óscar Trejo
-Jorge Molina
-Ángel Rodríguez = Ángel
-Ante Budimir
+Walter Pandiani | es | retirado
+Diego Tristán | es | retirado
+Juan Carlos Valerón | es | retirado
+Djalminha | es | retirado
+Mauro Silva | es | retirado
+Donato | es | retirado
+Roy Makaay | es, de, otras | retirado
+Albert Luque | es, en | retirado
+Joan Capdevila | es | retirado
+Darko Kovačević | es, it | retirado
+Nihat Kahveci = Nihat | es, otras | retirado
+Valery Karpin | es, otras | retirado
+Gaizka Mendieta | es, it, en | retirado
+Claudio López = Piojo López | es, it | retirado
+John Carew | es, en | retirado
+Rubén Baraja | es | retirado
+David Albelda | es | retirado
+Pablo Aimar | es, otras | retirado
+Vicente Rodríguez = Vicente | es | retirado
+Miguel Ángel Angulo | es | retirado
+Santiago Cañizares | es | retirado
+Fernando Morientes | es, fr, en | retirado
+Guti | es | retirado
+Iván Helguera | es | retirado
+Francisco Pavón | es | retirado
+Thomas Gravesen | en, es | retirado
+Julien Faubert | es, en, fr | retirado
+Royston Drenthe | es, en, otras
+Antonio Cassano | it, es | retirado
+Javier Saviola | es, otras | retirado
+Fabio Rochemback | es, en, otras | retirado
+Gerard López | es, fr | retirado
+Oleguer Presas = Oleguer | es, otras | retirado
+Giovanni van Bronckhorst = Bronckhorst, Gio | es, en, otras | retirado
+Ludovic Giuly | es, fr, it | retirado
+Juliano Belletti | es, en | retirado
+Eiður Guðjohnsen = Gudjohnsen, Eidur Gudjohnsen | es, en | retirado
+Bojan Krkić = Bojan | es, it, en | retirado
+Alexander Hleb | en, de, es | retirado
+Dmytro Chygrynskiy = Chigrinski, Dmytro Chigrinski | es, otras | retirado
+Martin Braithwaite | es, fr, otras
+Kevin-Prince Boateng | it, de, es, en | retirado
+Thomas Vermaelen | en, es, otras | retirado
+Frédéric Kanouté | es, en, fr | retirado
+Luís Fabiano | es, otras | retirado
+Enzo Maresca | es, it | retirado
+Ivica Dragutinović | es, otras | retirado
+Andrés Palop | es | retirado
+Diego Capel | es, otras
+Renato Dirnei = Renato | es | retirado
+Denílson | es | retirado
+Ricardo Oliveira | es, it, otras
+Rubén Castro | es
+Alfonso Pérez = Alfonso | es, fr | retirado
+Finidi George = Finidi | es, en, otras | retirado
+Marcos Senna | es | retirado
+Santi Ezquerro | es | retirado
+Joseba Etxeberria | es | retirado
+Julen Guerrero | es | retirado
+Ismael Urzaiz | es | retirado
+Aritz Aduriz | es | retirado
+Fran Yeste | es | retirado
+Dani Güiza | es, otras | retirado
+Ariel Ibagaza | es, otras | retirado
+Savo Milošević | es, en, it | retirado
+Patxi Puñal | es | retirado
+Raúl García | es | retirado
+Kiki Musampa | es, otras | retirado
+Demis Nikolaidis | es, otras | retirado
+Kiko Narváez = Kiko | es | retirado
+Milinko Pantić | es, otras | retirado
+José Luis Caminero | es | retirado
+Juan Eduardo Esnáider | es, it | retirado
+Gus Poyet = Gustavo Poyet | es, en | retirado
+Aleksandr Mostovoi | es, otras | retirado
+Haim Revivo | es, otras | retirado
+Catanha | es | retirado
+Pedro Munitis | es | retirado
+Iván de la Peña = De la Peña, Peña | es, it, fr | retirado
+Raúl Tamudo | es | retirado
+Moisés Hurtado | es | retirado
+Sergio García | es | retirado
+Joan Verdú | es | retirado
+Coro | es | retirado
+Dani Osvaldo | it, en, es | retirado
+Walter Samuel | it, es | retirado
+Jon Dahl Tomasson | it, es, de, en | retirado
+Tomas Brolin | it, en | retirado
+Faustino Asprilla = Tino Asprilla | it, en, otras | retirado
+Jay-Jay Okocha | en, fr, de | retirado
+Nwankwo Kanu | en, it, otras | retirado
+Taribo West | it, en | retirado
+El Hadji Diouf | en, fr | retirado
+Papa Bouba Diop | en, fr | retirado
+Emmanuel Adebayor | en, fr, es | retirado
+Asamoah Gyan | fr, it, en, otras | retirado
+Stephen Appiah | it, otras | retirado
+Sulley Muntari | it, en | retirado
+Tomáš Rosický | en, de | retirado
+Vladimír Šmicer | en, fr | retirado
+Milan Baroš | en, fr, otras | retirado
+Jan Koller | de, fr, otras | retirado
+Karel Poborský | en, it, otras | retirado
+Marek Jankulovski | it | retirado
+Tim Cahill | en, otras | retirado
+Harry Kewell | en, otras | retirado
+Mark Viduka | en, otras | retirado
+Park Ji-sung = Ji-sung Park | en, otras | retirado
+Hidetoshi Nakata | it, en | retirado
+Shunsuke Nakamura | es, it, otras | retirado
+Ali Daei | de, otras | retirado
+Claudio Pizarro | de, en | retirado
+Jefferson Farfán | de, otras | retirado
+Nolberto Solano | en, otras | retirado
+Iván Zamorano | es, it | retirado
+Marcelo Salas | it, otras | retirado
+Iván Córdoba | it, otras | retirado
+Mario Yepes | it, fr, otras | retirado
+Álvaro Recoba = Chino Recoba | it, otras | retirado
+Darío Silva | es, it, en | retirado
+Christian Vieri | it, es, fr | retirado
+Marco Materazzi | it, en | retirado
+Antonio Di Natale | it | retirado
+Fabio Quagliarella | it | retirado
+Luca Toni | it, de | retirado
+Sebastian Giovinco | it, otras
+Simone Zaza | it, es, en
+Graziano Pellè | en, it, otras | retirado
+Adrian Mutu | it, en | retirado
+Goran Pandev | it, otras | retirado
+Kevin Kurányi | de, otras | retirado
+Carsten Jancker | de | retirado
+Bernd Schneider | de | retirado
+Mario Gómez | de, it, otras | retirado
+Lukas Podolski | de, en, it, otras
+Ricardo Quaresma | es, it, en, otras
+Hélder Postiga | es, en, otras | retirado
+Maniche | es, it, en, otras | retirado
+Hugo Viana | es, en, otras | retirado
+Abel Xavier | en, it, es, otras | retirado
+Peter Crouch | en | retirado
+Emile Heskey | en | retirado
+Rory Delap | en | retirado
+Adebayo Akinfenwa | en | retirado
+Michu | es, en, it | retirado
+Dimitri Payet | fr, en
+André-Pierre Gignac | fr, otras
+Wissam Ben Yedder = Ben Yedder, Yedder | es, fr
+Josip Iličić | it
+Marek Hamšík | it, otras | retirado
+Borja Iglesias | es, de
+Enes Ünal | es, en, otras
+Lucas Pérez | es, en, otras
+Sergi Darder | es
+Óscar Trejo | es, fr
+Jorge Molina | es
+Ángel Rodríguez = Ángel | es
+Ante Budimir | es

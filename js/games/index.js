@@ -6,5 +6,5 @@ export const GAMES = [GAME];
 export const gameById = (id) => GAMES.find((g) => g.id === id);
 
 export function defaultConfig(game) {
-  return Object.fromEntries((game.configSchema || []).map((f) => [f.key, f.default]));
+  return Object.fromEntries((game.configSchema || []).map((f) => [f.key, f.multi ? [...f.default] : f.default]));
 }

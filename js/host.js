@@ -14,22 +14,13 @@ export class RoomHost {
   /** send(pid, msg): entrega un mensaje a un jugador */
   constructor({ code, resources, send }) {
     this.code = code;
-    this.resources = resources; // { lexicon, temas }: datos que solo carga el anfitrión
+    this.resources = resources; // { futbol }: datos que solo carga el anfitrión
     this.send = send;
     this.players = new Map(); // pid -> { pid, name, token, connected, away, joinedAt }
     this.hostId = null;
     this.phase = 'lobby';
     this.gameId = GAMES[0].id;
     this.configs = Object.fromEntries(GAMES.map((g) => [g.id, defaultConfig(g)]));
-    // juegos con temas elegibles: [{ name, icon, color, adult }]. Se recuerda la última elección
-    // del anfitrión; la primera vez salen todos activos menos los +18.
-    this.topics = {};
-    for (const g of GAMES) {
-      if (!g.topics || !g.topicKey) continue;
-      try { this.topics[g.id] = g.topics(resources); } catch { continue; }
-      const off = loadTopicsOff(g.id);
-      this.configs[g.id][g.topicKey] = this.topics[g.id].filter((t) => (off ? !off.includes(t.name) : !t.adult)).map((t) => t.name);
-    }
     this.game = null;
     this.results = null;
     this.rate = new Map();
@@ -107,23 +98,17 @@ export class RoomHost {
       case 'config': {
         const g = gameById(this.gameId);
         const field = g?.configSchema.find((f) => f.key === msg.key);
-        if (field && field.options.some((o) => o.v === msg.value) && this.phase !== 'game') {
-          this.configs[g.id][msg.key] = msg.value; this.broadcast();
+        if (!field || this.phase === 'game') return;
+        const c = this.configs[g.id];
+        if (field.multi && msg.value === 0) c[msg.key] = []; // vacío = todas
+        else if (!field.options.some((o) => o.v === msg.value)) return;
+        else if (!field.multi) c[msg.key] = msg.value;
+        else {
+          const on = c[msg.key].includes(msg.value) ? c[msg.key].filter((v) => v !== msg.value) : [...c[msg.key], msg.value];
+          c[msg.key] = on.length === field.options.length ? [] : on;
         }
+        this.broadcast();
         return;
-      }
-      case 'topic': {
-        const g = gameById(this.gameId);
-        if (!this.topics[g?.id] || this.phase === 'game') return;
-        const list = this.topics[g.id].map((t) => t.name);
-        const cur = this.configs[g.id][g.topicKey];
-        if (typeof msg.all === 'boolean') this.configs[g.id][g.topicKey] = msg.all ? [...list] : [];
-        else if (list.includes(msg.name)) {
-          const on = cur.includes(msg.name);
-          this.configs[g.id][g.topicKey] = list.filter((c) => (c === msg.name ? !on : cur.includes(c)));
-        } else return;
-        saveTopicsOff(g.id, list.filter((n) => !this.configs[g.id][g.topicKey].includes(n)));
-        this.broadcast(); return;
       }
       case 'start': return this.start(pid);
       case 'lobby':
@@ -139,10 +124,6 @@ export class RoomHost {
     const n = this.activePlayerIds().length;
     if (g.minPlayers && n < g.minPlayers) {
       if (pid) this.send(pid, { t: 'toast', msg: `${g.name} necesita al menos ${g.minPlayers} jugadores` });
-      return;
-    }
-    if (g.topicKey && this.topics[g.id] && !this.configs[g.id][g.topicKey].length) {
-      if (pid) this.send(pid, { t: 'toast', msg: 'Elige al menos un tema' });
       return;
     }
     this.results = null;
@@ -185,7 +166,7 @@ export class RoomHost {
       gameId: this.gameId,
       matchId: this.matchId || 0,
       config: this.configs[this.gameId],
-      topics: (this.phase !== 'game' && this.topics[this.gameId]) || null,
+      mixed: this.phase !== 'game' && !!gameById(this.gameId).mixes?.(this.resources, this.configs[this.gameId]),
       players: [...this.players.values()].map(({ pid, name, avatar, connected, away }) => ({ pid, name, avatar, connected, away })),
       results: this.results,
     };
@@ -204,15 +185,6 @@ export class RoomHost {
   broadcastRaw(msg) {
     for (const p of this.players.values()) if (p.connected) this.send(p.pid, msg);
   }
-}
-
-// Se guardan los temas desmarcados (no los marcados) para que los temas nuevos salgan activos
-const TOPICS_OFF = 'agoal-temas-off-';
-function loadTopicsOff(gameId) {
-  try { const v = JSON.parse(localStorage.getItem(TOPICS_OFF + gameId)); return Array.isArray(v) ? v : null; } catch { return null; }
-}
-function saveTopicsOff(gameId, names) {
-  try { localStorage.setItem(TOPICS_OFF + gameId, JSON.stringify(names)); } catch { /* sin almacenamiento: no pasa nada */ }
 }
 
 function cleanName(n) {
